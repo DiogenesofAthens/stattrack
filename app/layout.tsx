@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "StatTrack — NBA Analytics",
+  title: "StatTrack: NBA Analytics",
   description: "NBA analytics dashboard for coaches and analysts",
 };
 

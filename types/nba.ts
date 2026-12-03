@@ -1,15 +1,10 @@
-export interface TrendData {
-  date: string; // ISO date string, e.g. "2026-03-30"
-  points: number;
-}
-
 export interface Player {
   id: string;
   name: string;
   team: string;
   ppg: number;
+  fgPct: number; // 0 to 1, as NBA.com reports it
   position: string;
-  trend: TrendData[];
 }
 
 export interface Insight {
@@ -24,8 +19,8 @@ export interface Insight {
 
 export interface MetricSummary {
   label: string;
-  value: string | number;
-  delta: number; // positive = up, negative = down
+  value: string;
+  detail: string; // where the value comes from, shown under it
 }
 
 export interface ScoringLeader {

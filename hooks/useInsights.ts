@@ -43,7 +43,7 @@ export function useInsights(): { insights: Insight[]; loading: boolean; error: s
             team: i.team,
             stat: i.last5_avg_pts,
             seasonAvg: i.season_avg_pts,
-            statLabel: "PPG (last 5 games)",
+            statLabel: "PPG, final 5 games",
           }))
         );
         setError(null);

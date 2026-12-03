@@ -7,19 +7,51 @@ import InsightAlert from "@/components/InsightAlert";
 import { usePlayers } from "@/hooks/usePlayers";
 import { useInsights } from "@/hooks/useInsights";
 import { useScoringLeaders } from "@/hooks/useScoringLeaders";
-import type { MetricSummary } from "@/types/nba";
+import type { MetricSummary, Player } from "@/types/nba";
 
-const METRICS: MetricSummary[] = [
-  { label: "League Avg PPG", value: "114.2", delta: 2.1 },
-  { label: "Games Played", value: 1080, delta: 0 },
-  { label: "Total 3PM", value: "12,840", delta: 4.7 },
-  { label: "Avg Pace", value: "100.4", delta: -0.8 },
-];
+// Fixed by the schedule, not read from the snapshot: each of the 30 teams
+// plays 82 regular season games, and every game involves two teams.
+const SEASON_GAMES: MetricSummary = {
+  label: "Regular season games",
+  value: (30 * 82 / 2).toLocaleString("en-US"),
+  detail: "30 teams × 82 games ÷ 2",
+};
+
+const PLAYER_METRIC_COUNT = 3;
+
+// Computed from public/data/players.json, which holds NBA.com's top 10
+// scorers. The snapshot has no team or league totals, so league averages,
+// three pointers made and pace cannot be derived from it.
+function playerMetrics(players: Player[]): MetricSummary[] {
+  if (players.length === 0) return [];
+  const n = players.length;
+  const leader = players.reduce((best, p) => (p.ppg > best.ppg ? p : best));
+  const meanPpg = players.reduce((sum, p) => sum + p.ppg, 0) / n;
+  const bestFg = players.reduce((best, p) => (p.fgPct > best.fgPct ? p : best));
+  return [
+    {
+      label: "Scoring leader PPG",
+      value: leader.ppg.toFixed(1),
+      detail: `${leader.name}, ${leader.team}`,
+    },
+    {
+      label: `Top ${n} average PPG`,
+      value: meanPpg.toFixed(1),
+      detail: `Mean of the ${n} leading scorers`,
+    },
+    {
+      label: `Best FG% in top ${n}`,
+      value: `${(bestFg.fgPct * 100).toFixed(1)}%`,
+      detail: `${bestFg.name}, ${bestFg.team}`,
+    },
+  ];
+}
 
 export default function Page() {
   const { players, loading: playersLoading, error: playersError } = usePlayers();
   const { insights, loading: insightsLoading, error: insightsError } = useInsights();
   const { leaders, loading: leadersLoading } = useScoringLeaders();
+  const metrics = [SEASON_GAMES, ...playerMetrics(players)];
 
   return (
     <div className="min-h-screen bg-slate-900 text-slate-100">
@@ -40,18 +72,25 @@ export default function Page() {
         </div>
         {playersError && (
           <div className="rounded-lg border border-rose-500/30 bg-rose-500/10 px-4 py-3 text-sm text-rose-400">
-            Backend unavailable — some data could not be loaded.
+            Player data could not be loaded.
           </div>
         )}
         {/* Metric summary row */}
         <section>
           <h2 className="text-xs font-medium uppercase tracking-widest text-slate-500 mb-4">
-            Illustrative League Benchmarks
+            League snapshot, 2025–26 regular season
           </h2>
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
-            {METRICS.map((m) => (
+            {metrics.map((m) => (
               <MetricCard key={m.label} metric={m} />
             ))}
+            {playersLoading &&
+              Array.from({ length: PLAYER_METRIC_COUNT }, (_, n) => (
+                <div
+                  key={n}
+                  className="rounded-xl bg-slate-800 border border-slate-700 h-32 animate-pulse"
+                />
+              ))}
           </div>
         </section>
 
@@ -89,7 +128,7 @@ export default function Page() {
             </div>
           ) : insightsError || insights.length === 0 ? (
             <p className="text-sm text-slate-500">
-              {insightsError ? `Could not load anomaly alerts: ${insightsError}` : "No alerts — live game data resumes with the season; the backend may also be warming up."}
+              {insightsError ? `Could not load anomaly alerts: ${insightsError}` : "No anomaly alerts in this snapshot."}
             </p>
           ) : (
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3">

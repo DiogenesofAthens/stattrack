@@ -80,7 +80,7 @@ export default function ScoringLeadersChart({ leaders }: ScoringLeadersChartProp
   return (
     <div className="rounded-xl bg-slate-800 border border-slate-700 p-5">
       <p className="text-xs font-medium uppercase tracking-widest text-slate-400 mb-4">
-        Scoring Leaders — Season PPG
+        Scoring Leaders: Season PPG
       </p>
       <div className="h-[360px]">
         <Bar data={data} options={options} />

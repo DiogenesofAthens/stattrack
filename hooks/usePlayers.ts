@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import type { Player, TrendData } from "@/types/nba";
+import type { Player } from "@/types/nba";
 
 // Static 2025-26 snapshot served from public/data; the live API is offline.
 const DATA_BASE = "/data";
@@ -42,8 +42,8 @@ export function usePlayers(): { players: Player[]; loading: boolean; error: stri
             name: p.name,
             team: p.team,
             ppg: p.pts,
+            fgPct: p.fg_pct,
             position: "",
-            trend: [] as TrendData[],
           }))
         );
         setLoading(false);

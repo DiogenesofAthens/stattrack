@@ -33,7 +33,7 @@ The scoring-leaders response has this shape:
 {"players":[{"player_id":1629029,"name":"Luka Doncic","team":"LAL","pts":33.5}]}
 ```
 
-`hooks/useTrends.ts` and `components/TrendChart.tsx` are currently unused by `app/page.tsx`. The hook requests `GET /api/trends/{player_id}`, but the current backend does not expose that route. Do not treat it as an active API path without implementing and validating the backend contract first.
+The summary cards in `app/page.tsx` are computed from `players.json` (scoring leader, top 10 mean PPG, best FG% in the top 10), plus the fixed 1,230 game regular season schedule. The snapshot has no team or league totals, so do not add league averages, totals or pace without a data source that contains them. The unused `useTrends` hook and `TrendChart` component were removed on 2026-12-03; the backend had replaced `GET /api/trends/{player_id}` with `GET /api/scoring-leaders`.
 
 ## Key files
 
