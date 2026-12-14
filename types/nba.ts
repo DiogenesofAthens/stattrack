@@ -24,7 +24,7 @@ export interface Insight {
   seasonAvg: number;
   deltaPct: number;
   statLabel: string;
-  games: number[]; // points per game, oldest first; empty if the snapshot has no game logs
+  games: { game_date: string; matchup: string; pts: number }[];
 }
 
 export interface MetricSummary {

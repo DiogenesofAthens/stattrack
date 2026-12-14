@@ -1,3 +1,4 @@
+import SiteHeader from "@/components/SiteHeader";
 import MetricCard from "@/components/MetricCard";
 import LeadersExplorer from "@/components/LeadersExplorer";
 import InsightAlert from "@/components/InsightAlert";
@@ -49,32 +50,22 @@ export default function Page() {
 
   return (
     <div className="min-h-screen bg-slate-900 text-slate-100">
-      <header className="border-b border-slate-800 px-6 py-4 flex items-center gap-3">
-        <span className="text-sky-400 font-black text-lg tracking-tight">
-          STAT<span className="text-slate-100">TRACK</span>
-        </span>
-        <span className="text-slate-400 text-sm">NBA Analytics Dashboard</span>
-        <span className="ml-auto rounded-full bg-sky-500/10 border border-sky-500/20 px-3 py-0.5 text-xs text-sky-400 font-medium">
-          {info.season} Season
-        </span>
-      </header>
-
-      <main className="mx-auto max-w-7xl px-6 py-8 space-y-8">
-        <div className="rounded-lg border border-sky-500/20 bg-sky-500/10 px-4 py-3 text-sm text-sky-300">
-          {info.season} {info.seasonType.toLowerCase()}, captured {info.capturedOn}
-          {info.lastGameOn ? ` (newest game: ${info.lastGameOn})` : ""}. A snapshot refreshed by hand, not live.
-          Data:{" "}
-          <a href="https://www.nba.com/stats" className="font-medium underline underline-offset-2 hover:text-sky-200">
-            NBA.com
-          </a>
-          .
+      <SiteHeader section="dashboard" />
+      <main className="mx-auto max-w-7xl px-4 py-7 sm:px-6 space-y-7">
+        <div className="flex flex-wrap gap-3 justify-between items-end">
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-widest text-sky-300">{info.season} {info.seasonType}</p>
+            <h1 className="mt-1 text-3xl font-bold tracking-tight">NBA scoring leaders</h1>
+          </div>
+          <div className="text-sm text-slate-300 sm:text-right">
+            {info.lastGameOn && <p>Games through {info.lastGameOn}</p>}
+            <p className="text-xs text-slate-400">Captured {info.capturedOn} · <a href="https://www.nba.com/stats/leaders" className="text-sky-300 underline underline-offset-2">NBA.com</a></p>
+          </div>
         </div>
 
         <section>
-          <h2 className="text-xs font-medium uppercase tracking-widest text-slate-400 mb-4">
-            League snapshot, {info.season} {info.seasonType.toLowerCase()}
-          </h2>
-          <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
+          <h2 className="sr-only">League snapshot</h2>
+          <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
             {metrics.map((m) => (
               <MetricCard key={m.label} metric={m} />
             ))}
@@ -87,17 +78,17 @@ export default function Page() {
 
         <section>
           <h2 className="text-xs font-medium uppercase tracking-widest text-slate-400 mb-1">
-            Anomaly Alerts
+            Scoring streaks
           </h2>
           <p className="text-xs text-slate-400 mb-4">
             Average points in each player&apos;s {RECENT_GAMES} most recent games against their season average. Hot
-            is {pct(HOT_THRESHOLD)} or more above it, cold {pct(COLD_THRESHOLD)} or more below; anything between is
+            is {pct(HOT_THRESHOLD)} or more above it. Cold is {pct(COLD_THRESHOLD)} or more below. Anything between is
             watch.
           </p>
           {insights.length === 0 ? (
             <p className="text-sm text-slate-400">No anomaly alerts in this snapshot.</p>
           ) : (
-            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3">
+            <div className="grid items-start grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-3">
               {insights.map((insight) => (
                 <InsightAlert key={insight.id} insight={insight} />
               ))}

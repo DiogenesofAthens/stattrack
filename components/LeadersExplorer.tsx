@@ -45,9 +45,9 @@ export default function LeadersExplorer({ players }: LeadersExplorerProps) {
 
   return (
     <div className="grid grid-cols-1 gap-6 xl:grid-cols-5">
-      <div className="xl:col-span-3 rounded-xl bg-slate-800 border border-slate-700 p-5">
+      <div className="xl:col-span-3 rounded-xl bg-slate-800 border border-slate-700 p-3 sm:p-5">
         <p className="text-xs font-medium uppercase tracking-widest text-slate-400 mb-4">
-          Top {players.length} scorers: per game averages
+          Top {players.length} · Per game averages
         </p>
         <div className="overflow-x-auto">
           <table className="w-full text-sm tabular-nums">
@@ -61,7 +61,7 @@ export default function LeadersExplorer({ players }: LeadersExplorerProps) {
                     #{arrow("rank")}
                   </button>
                 </th>
-                <th scope="col" className="py-2 px-2 text-left font-medium">Player</th>
+                <th scope="col" className="sticky left-0 bg-slate-800 py-2 px-2 text-left font-medium">Player</th>
                 {STAT_COLUMNS.map((c) => (
                   <th
                     key={c.key}
@@ -81,7 +81,7 @@ export default function LeadersExplorer({ players }: LeadersExplorerProps) {
               {sorted.map((p) => (
                 <tr key={p.id} className="hover:bg-slate-700/30">
                   <td className="py-2 pr-2 text-right text-xs text-slate-400">{p.rank}</td>
-                  <th scope="row" className="py-2 px-2 text-left font-semibold text-slate-100 whitespace-nowrap">
+                  <th scope="row" className="sticky left-0 bg-slate-800 py-2 px-2 text-left font-semibold text-slate-100 sm:whitespace-nowrap min-w-28">
                     {p.name}
                     <span className="ml-1.5 text-xs font-normal text-slate-400">{p.team}</span>
                   </th>

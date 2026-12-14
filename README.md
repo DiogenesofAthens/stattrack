@@ -1,16 +1,16 @@
 # StatTrack
 
-StatTrack is an NBA analytics dashboard for the current season's top scorers. It shows their per-game averages in a sortable table and chart, and flags hot and cold scoring stretches.
+StatTrack is an NBA analytics dashboard for the current season's top scorers. It shows their per-game averages in a sortable table and chart, and flags hot and cold scoring stretches. Expand a streak to see each game. The [cap planner](/app/cap) models two-team trades.
 
 ## Stack
 
-- Next.js 16 (App Router) and React 19, prerendered as a static page
+- Next.js 16 (App Router) and React 19, prerendered as static pages
 - TypeScript, Tailwind CSS 4, Chart.js
 - Data: snapshots of NBA.com stats, captured in a browser and built into JSON
 
 ## Architecture
 
-The page is a Server Component that reads `public/data/*.json` at build time, so the data ships in the HTML. Only the stat table and chart run in the browser, because they share a sort.
+The dashboard is a Server Component that reads `public/data/*.json` at build time, so the data ships in the HTML. Only the stat table and chart run in the browser, because they share a sort.
 
 The data files are built from raw captures in `data/captures/`:
 
@@ -26,7 +26,21 @@ The first three keep the response shapes of the retired FastAPI service (`stattr
 
 An alert compares a player's average over their 5 most recent games with their season average. Hot means 15% or more above it, cold means 15% or more below, and anything in between is watch.
 
+## Cap planner
+
+The /cap demo uses a separate Dec 14, 2026 snapshot in `data/cap-2026-27.json`. Its 30 teams include standard contracts, total cap allocations with holds, tax and apron payrolls, hard caps, trade restrictions and exceptions. The daily scoring refresh only updates the fan dashboard.
+
+- [JJNBA team sheets](https://jjnba.com/), [salaries](https://jjnba.com/contracts/), [hard caps](https://jjnba.com/cba/hard-cap/), [restrictions](https://jjnba.com/cba/trade-restrictions/) and [exceptions](https://jjnba.com/cba/trade-exceptions/)
+- [NBA 2026–27 thresholds](https://www.nba.com/news/nba-salary-cap-2026-27-season) and [2023–24 base cap](https://pr.nba.com/nba-salary-cap-for-2023-24-season-set-at-136-021-million/)
+- [CBA](https://www.nbpa.com/cba), Article VII §§2(e), 6(j), 8(d)
+
+The planner uses a single salary package on each side. It shows estimated changes in room and flags selected eligibility and contract issues. Salary amounts transfer dollar for dollar. The model omits detailed guarantee, incentive and bonus calculations, multi-exception structures, picks and cash. Suggested swaps minimize savings needed to clear a line while keeping the first team's three largest salaries.
+
 ## Refreshing the data
+
+With Chrome installed, run `node scripts/snapshot/refresh.ts` from the project root. The daily Mac job runs `scripts/snapshot/daily.sh` in a disposable checkout. It skips unchanged results, validates changed snapshots, runs tests and a production build, then pushes only the capture and generated data to main. It requires Node 24+, Chrome, Git push access and an active desktop session.
+
+### Manual capture
 
 stats.nba.com blocks scripted requests from servers and terminals, so the capture runs in a browser:
 
@@ -58,6 +72,6 @@ Node 24 or later is required: the tests and the snapshot script run TypeScript d
 
 ## Known limitations
 
-- The data is a hand-refreshed snapshot, not live.
+- Scoring data is a daily snapshot. The dashboard displays the latest available game and capture dates.
 - Only the top 10 scorers are covered, so there are no team or league totals. The one league figure, 1,230 regular season games, comes from the schedule: 30 teams × 82 games ÷ 2.
-- Data comes from NBA.com, whose terms allow non-commercial use with credit to NBA.com.
+- Scoring data comes from [NBA.com](https://www.nba.com/stats/leaders). See the [terms of use](https://www.nba.com/termsofuse).

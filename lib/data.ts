@@ -58,7 +58,7 @@ export function getDashboard(): Dashboard {
   checkConsistency(snapshot);
 
   const gamesById = new Map(
-    snapshot.gameLogs.players.map((p) => [p.player_id, p.games.map((g) => g.pts)])
+    snapshot.gameLogs.players.map((p) => [p.player_id, p.games])
   );
   const { meta } = snapshot;
 

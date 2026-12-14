@@ -17,7 +17,7 @@ Follow `AGENTS.md`: read the bundled docs under `node_modules/next/dist/docs/` b
 4. `lib/data.ts` imports those files, validates them with the parsers in `lib/snapshot.ts`, and maps them to the view types in `types/nba.ts`. A malformed file fails `next build`.
 5. `app/page.tsx` renders the dashboard. `LeadersExplorer` (stat table and chart sharing one sort) is the only client component besides the chart.
 
-README.md has the step-by-step refresh procedure.
+README.md has the daily and manual refresh procedures. The separate /cap route uses data/cap-2026-27.json and lib/cap.ts for the two-team salary screen. Update its data date, restrictions and thresholds together when refreshing the cap sheets.
 
 ### Rules that keep it honest
 
@@ -25,7 +25,7 @@ README.md has the step-by-step refresh procedure.
 - `buildSnapshot` throws when a game log is missing. It never falls back to the season average, as the old route did.
 - The snapshot covers only the top 10 scorers. League averages, totals or pace need a data source that has them. The one league figure, 1,230 games, comes from the schedule.
 - `lib/snapshot.ts`, `scripts/` and the tests run under plain Node with type stripping. That means erasable TypeScript only (enforced by `erasableSyntaxOnly`), relative imports with a `.ts` extension, and no `@/` alias.
-- NBA.com's terms allow its stats for news or private, non-commercial use with prominent credit to NBA.com. Keep the NBA.com credit in the banner. Before any commercial use, or an automated scheduled refresh, the data needs a licensed source; see NOTES.md.
+- NBA.com's terms allow its stats for news or private, non-commercial use with prominent credit to NBA.com. Keep the NBA.com credit in the banner. See NOTES.md for the source and scheduling decisions.
 
 ## Verification
 

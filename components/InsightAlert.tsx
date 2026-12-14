@@ -30,8 +30,8 @@ export default function InsightAlert({ insight }: InsightAlertProps) {
   const n = insight.games.length;
 
   return (
-    <div className="rounded-xl bg-slate-800 border border-slate-700 px-5 py-4 flex flex-col gap-3">
-      <div className="flex items-start gap-4">
+    <div className="rounded-xl bg-slate-800 border border-slate-700 p-3 sm:p-5 flex flex-col gap-3">
+      <div className="flex items-start gap-2">
         <span
           className={`mt-0.5 shrink-0 rounded-full px-2.5 py-0.5 text-xs font-semibold ${BADGE_STYLES[insight.badge]}`}
         >
@@ -54,7 +54,7 @@ export default function InsightAlert({ insight }: InsightAlertProps) {
       {n >= 2 && (
         <div>
           <Sparkline
-            values={insight.games}
+            values={insight.games.map(game => game.pts)}
             average={insight.seasonAvg}
             highlightLast={RECENT_GAMES}
             color={LINE_COLORS[insight.badge]}
@@ -62,8 +62,20 @@ export default function InsightAlert({ insight }: InsightAlertProps) {
           />
           <p className="mt-1 flex justify-between text-[11px] text-slate-400">
             <span>{n} games</span>
-            <span>dashed: season avg</span>
+            <span>Dashed line · season average</span>
           </p>
+          <details className="mt-3 text-sm">
+            <summary className="cursor-pointer text-sky-300">Game log</summary>
+            <ol className="mt-2 max-h-60 overflow-y-auto divide-y divide-slate-700">
+              {[...insight.games].reverse().map((game, index) => (
+                <li className="flex justify-between gap-2 py-2 pr-2 text-xs tabular-nums" key={game.game_date}>
+                  <time className="text-slate-400">{game.game_date}</time>
+                  <span>{game.matchup}</span>
+                  <strong className={index < RECENT_GAMES ? "text-sky-300" : ""}>{game.pts} PTS</strong>
+                </li>
+              ))}
+            </ol>
+          </details>
         </div>
       )}
     </div>
