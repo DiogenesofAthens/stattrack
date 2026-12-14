@@ -17,6 +17,7 @@ export interface Contract {
 export interface Team {
   name: string;
   cap: number; // Total allocations including holds
+  signingExceptionHolds?: number; // Retained MLE and bi-annual balances outside the cap sheet total
   tax: number;
   apron: number;
   hardCap: number | null;
@@ -45,7 +46,10 @@ export function evaluate(team: Team, sent: Contract[], received: Contract[], dat
   const roster = team.players.length - sent.length + received.length;
   const problems: string[] = [];
   const review: string[] = [];
-  const room = limits.cap - team.cap;
+  const available = team.exceptions.filter(e => e.expires >= date);
+  // Article VII §6(n). Retaining exceptions can extinguish apparent cap room.
+  const holds = available.reduce((sum, e) => sum + e.amount, team.signingExceptionHolds ?? 0);
+  const room = Math.max(0, limits.cap - team.cap - holds);
   const firstApronRoom = limits.first - team.apron;
   const roomLimit = room > 0 ? outgoing + room + 250_000 : 0;
   const expanded = outgoing ? expandedLimit(outgoing) : 0;
@@ -53,14 +57,20 @@ export function evaluate(team: Team, sent: Contract[], received: Contract[], dat
   const matchingLimit = Math.max(outgoing, Math.min(
     Math.max(expanded, roomLimit), outgoing + firstApronRoom
   ));
-  const available = team.exceptions.filter(e => e.expires >= date);
-  const exception = [...available].sort((a, b) => b.expires.localeCompare(a.expires)).find(e => {
-    // §2(e), row F. Prior-season exceptions trigger a first-apron hard cap.
-    const priorSeason = e.expires < "2027-07-01";
-    const allowance = apron > limits.first ? 0 : 250_000;
-    return incoming > matchingLimit && incoming <= e.amount + allowance &&
-      (!priorSeason || apron <= limits.first);
+  // §2(e), row F. Prior-season exceptions trigger a first-apron hard cap.
+  // §6(j)(3). The $250k allowance only applies through the first apron.
+  const exceptionLimits = available.map(e => {
+    const belowFirst = Math.min(e.amount + 250_000, outgoing + firstApronRoom);
+    const aboveFirst = e.expires < "2027-07-01" ? 0 : e.amount;
+    return { ...e, limit: Math.max(belowFirst, aboveFirst) };
   });
+  const incomingLimit = Math.min(
+    Math.max(matchingLimit, ...exceptionLimits.map(e => e.limit)),
+    team.hardCap ? outgoing + team.hardCap - team.apron : Infinity
+  );
+  const exception = incoming > matchingLimit
+    ? exceptionLimits.sort((a, b) => b.expires.localeCompare(a.expires)).find(e => incoming <= e.limit)
+    : undefined;
   const aggregate = sent.length > 1 && incoming > 0 && !exception && incoming > roomLimit;
   const expandedMatch = incoming > outgoing + 250_000 && incoming > roomLimit && incoming <= matchingLimit;
   let method = incoming ? "Standard match" : "No incoming salary";
@@ -97,7 +107,7 @@ export function evaluate(team: Team, sent: Contract[], received: Contract[], dat
     if (player.review) review.push(`${player.name} · ${player.review}`);
     if (player.kicker) review.push(`${player.name} · verify ${player.kicker} trade bonus`);
   }
-  return { outgoing, incoming, delta, apron, roster, matchingLimit, method, problems, review, available, hardCap };
+  return { outgoing, incoming, delta, apron, roster, matchingLimit, incomingLimit, exception, method, problems, review, available, hardCap };
 }
 
 export type Goal = "tax" | "first" | "second";

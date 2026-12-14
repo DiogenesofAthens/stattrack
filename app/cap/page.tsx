@@ -1,5 +1,6 @@
 import SiteHeader from "@/components/SiteHeader";
 import CapPlanner from "@/components/CapPlanner";
+import Link from "next/link";
 
 export const metadata = {
   title: "Trade & salary cap planner | StatTrack",
@@ -12,7 +13,10 @@ export default function CapPage() {
       <SiteHeader section="cap" />
       <main className="mx-auto w-full max-w-7xl px-4 py-7 sm:px-6">
         <p className="text-xs font-semibold uppercase tracking-widest text-sky-300">2026–27 · Front office demo</p>
-        <h1 className="mt-1 text-3xl font-bold tracking-tight">Trade &amp; salary cap planner</h1>
+        <div className="mt-1 flex flex-wrap items-center justify-between gap-3">
+          <h1 className="text-3xl font-bold tracking-tight">Trade &amp; salary cap planner</h1>
+          <Link href="/memphis" className="text-sm font-semibold text-sky-300 hover:underline">Memphis exception tracker →</Link>
+        </div>
         <p className="mt-2 text-sm text-slate-300">
           Choose two teams and select the players each would send. Estimates use Dec 14 cap sheets.
         </p>

@@ -1212,6 +1212,7 @@
   {
     "name": "Memphis Grizzlies",
     "cap": 161239354,
+    "signingExceptionHolds": 10171000,
     "tax": 161239354,
     "apron": 163589354,
     "hardCap": 209015000,
