@@ -11,7 +11,7 @@ export default function MetricCard({ metric }: MetricCardProps) {
         {metric.label}
       </span>
       <span className="text-3xl font-bold text-slate-100">{metric.value}</span>
-      <span className="text-sm text-slate-500">{metric.detail}</span>
+      <span className="text-sm text-slate-400">{metric.detail}</span>
     </div>
   );
 }

@@ -5,55 +5,34 @@
 
 ## Overview
 
-StatTrack is a client-rendered NBA analytics dashboard built with the Next.js App Router, TypeScript, Tailwind CSS, and Chart.js. The page currently reads a static 2025-26 snapshot from `public/data/*.json`, which keeps the response shapes of the FastAPI backend. The production backend at `https://api.kirkwessman.com/api` is offline (Railway returns "Application not found" as of 2026-10-21).
+StatTrack is an NBA analytics dashboard: Next.js App Router, TypeScript, Tailwind CSS 4 and Chart.js. The page is a Server Component prerendered at build time from a snapshot in `public/data/*.json`. There is no backend: the FastAPI service at `api.kirkwessman.com` has been offline since October 2026 (Railway: "Application not found").
 
-## Stack and commands
+Follow `AGENTS.md`: read the bundled docs under `node_modules/next/dist/docs/` before relying on remembered Next.js behavior.
 
-- Next.js 16.2.3 with Turbopack
-- React 19.2.4
-- TypeScript 5 in strict mode
-- Tailwind CSS 4
-- Chart.js through `react-chartjs-2`
-- `npm run dev` starts local development.
-- `npm run lint` runs ESLint.
-- `npm run build` performs the production build and TypeScript checks.
+## Data flow
 
-Follow the Next.js-specific instructions imported from `AGENTS.md`. In particular, consult the installed Next.js documentation under `node_modules/next/dist/docs/` before relying on remembered framework behavior.
+1. `scripts/snapshot/capture.js` runs in a browser tab on nba.com and returns a raw capture: the top 10 scorers plus each one's game log. stats.nba.com blocks scripted requests from servers and terminals, so the capture only works from a real browser.
+2. The capture is saved in `data/captures/<YYYY-MM-DD>.json` and committed. These files are the source of truth.
+3. `npm run snapshot:build -- data/captures/<file>` runs `buildSnapshot` in `lib/snapshot.ts` and writes `public/data/`: `players.json`, `scoring-leaders.json`, `insights.json`, `game-logs.json` and `meta.json`.
+4. `lib/data.ts` imports those files, validates them with the parsers in `lib/snapshot.ts`, and maps them to the view types in `types/nba.ts`. A malformed file fails `next build`.
+5. `app/page.tsx` renders the dashboard. `LeadersExplorer` (stat table and chart sharing one sort) is the only client component besides the chart.
 
-## Current data flow
+README.md has the step-by-step refresh procedure.
 
-- `hooks/usePlayers.ts` fetches `/data/players.json` (the `GET /api/players` shape) and maps API player records to the frontend `Player` type.
-- `hooks/useInsights.ts` fetches `/data/insights.json` (the `GET /api/insights` shape) and maps hot, cold, and watch records to alert cards.
-- `hooks/useScoringLeaders.ts` fetches `/data/scoring-leaders.json` (the `GET /api/scoring-leaders` shape) and supplies the horizontal scoring-leaders chart.
-- `app/page.tsx` composes the dashboard and invokes all three active hooks.
+### Rules that keep it honest
 
-The scoring-leaders response has this shape:
+- `players.json`, `scoring-leaders.json` and `insights.json` keep the retired API's snake_case response shapes, and `buildSnapshot` reproduces its router logic exactly. A 2026-12-13 parity run against `stattrack-api/routers/*.py` produced identical values. Change the alert rule (5 most recent games vs. season average, ±15%) only on purpose, and update the tests and README with it.
+- `buildSnapshot` throws when a game log is missing. It never falls back to the season average, as the old route did.
+- The snapshot covers only the top 10 scorers. League averages, totals or pace need a data source that has them. The one league figure, 1,230 games, comes from the schedule.
+- `lib/snapshot.ts`, `scripts/` and the tests run under plain Node with type stripping. That means erasable TypeScript only (enforced by `erasableSyntaxOnly`), relative imports with a `.ts` extension, and no `@/` alias.
+- NBA.com's terms allow its stats for news or private, non-commercial use with prominent credit to NBA.com. Keep the NBA.com credit in the banner. Before any commercial use, or an automated scheduled refresh, the data needs a licensed source; see NOTES.md.
 
-```json
-{"players":[{"player_id":1629029,"name":"Luka Doncic","team":"LAL","pts":33.5}]}
-```
+## Verification
 
-The summary cards in `app/page.tsx` are computed from `players.json` (scoring leader, top 10 mean PPG, best FG% in the top 10), plus the fixed 1,230 game regular season schedule. The snapshot has no team or league totals, so do not add league averages, totals or pace without a data source that contains them. The unused `useTrends` hook and `TrendChart` component were removed on 2026-12-03; the backend had replaced `GET /api/trends/{player_id}` with `GET /api/scoring-leaders`.
-
-## Key files
-
-- `app/page.tsx` — dashboard composition and loading/error states
-- `app/globals.css` — global styling
-- `hooks/` — backend requests and response mapping
-- `components/ScoringLeadersChart.tsx` — horizontal PPG chart
-- `types/nba.ts` — shared frontend data types
-
-## Integration and verification
-
-- The data base path (`DATA_BASE`) is currently repeated in the active hooks. Keep them consistent when changing it, including when pointing them back at a live API.
-- Preserve the backend's snake_case response fields at the API boundary and map them explicitly to frontend types.
-- Trace changes through fetch, response shape, state, and rendering.
-- Before considering a code change complete, run `npm run lint` and `npm run build`.
-- Do not commit, push, or trigger a deployment unless the user asks for it.
+Before a change is done, run `npm run lint`, `npm test` and `npm run build`. `npm test` also validates the committed `public/data` files and fails if they differ from a rebuild of the newest capture, so regenerate them with `snapshot:build` and never edit them by hand.
 
 ## Repository and production
 
-- Branch: `main`
-- Remote: `https://github.com/DiogenesofAthens/stattrack`
-- Production site: `https://stattrack.kirkwessman.com`
-- `NOTES.md` is gitignored and exists only locally. It holds the START HERE board, the session log and the project notes, and is imported at the top of this file. Never commit or push it, because this repo is public.
+- Branch: `main`. Remote: `https://github.com/DiogenesofAthens/stattrack` (public).
+- Production: `https://stattrack.kirkwessman.com` on Vercel (project `stattrack`, Node 24.x). A push to `main` deploys it. Commit, push or deploy only when Kirk asks.
+- `NOTES.md` is gitignored and local only. It holds the START HERE board, the session log and the strategy notes, and is imported at the top of this file. Never commit or push it.
