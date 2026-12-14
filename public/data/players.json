@@ -17,13 +17,13 @@
       "player_id": 1641705,
       "name": "Victor Wembanyama",
       "team": "SAS",
-      "gp": 23,
-      "pts": 31.6,
-      "reb": 12.3,
-      "ast": 3,
-      "fg_pct": 0.537,
+      "gp": 24,
+      "pts": 32.2,
+      "reb": 12.4,
+      "ast": 3.3,
+      "fg_pct": 0.536,
       "fg3_pct": 0.338,
-      "ft_pct": 0.781,
+      "ft_pct": 0.786,
       "rank": 2
     },
     {
@@ -118,16 +118,16 @@
       "rank": 9
     },
     {
-      "player_id": 1642843,
-      "name": "Cooper Flagg",
-      "team": "DAL",
-      "gp": 22,
-      "pts": 25.2,
-      "reb": 6.5,
-      "ast": 7,
-      "fg_pct": 0.476,
-      "fg3_pct": 0.306,
-      "ft_pct": 0.869,
+      "player_id": 1643411,
+      "name": "Darius Acuff Jr.",
+      "team": "SAC",
+      "gp": 24,
+      "pts": 25.5,
+      "reb": 3.7,
+      "ast": 6.8,
+      "fg_pct": 0.409,
+      "fg3_pct": 0.338,
+      "ft_pct": 0.858,
       "rank": 10
     }
   ]

@@ -227,6 +227,11 @@
           "game_date": "2026-12-08",
           "matchup": "SAS @ MEM",
           "pts": 35
+        },
+        {
+          "game_date": "2026-12-13",
+          "matchup": "SAS vs. LAC",
+          "pts": 46
         }
       ]
     },
@@ -1056,117 +1061,127 @@
       ]
     },
     {
-      "player_id": 1642843,
+      "player_id": 1643411,
       "games": [
         {
           "game_date": "2026-10-21",
-          "matchup": "DAL @ HOU",
-          "pts": 32
-        },
-        {
-          "game_date": "2026-10-23",
-          "matchup": "DAL @ IND",
-          "pts": 14
-        },
-        {
-          "game_date": "2026-10-26",
-          "matchup": "DAL @ MIA",
-          "pts": 29
-        },
-        {
-          "game_date": "2026-10-28",
-          "matchup": "DAL vs. OKC",
-          "pts": 26
-        },
-        {
-          "game_date": "2026-10-30",
-          "matchup": "DAL vs. HOU",
-          "pts": 33
-        },
-        {
-          "game_date": "2026-11-02",
-          "matchup": "DAL vs. SAC",
-          "pts": 17
-        },
-        {
-          "game_date": "2026-11-04",
-          "matchup": "DAL @ SAS",
-          "pts": 19
-        },
-        {
-          "game_date": "2026-11-06",
-          "matchup": "DAL vs. UTA",
-          "pts": 21
-        },
-        {
-          "game_date": "2026-11-08",
-          "matchup": "DAL vs. BKN",
-          "pts": 25
-        },
-        {
-          "game_date": "2026-11-09",
-          "matchup": "DAL vs. IND",
-          "pts": 43
-        },
-        {
-          "game_date": "2026-11-12",
-          "matchup": "DAL @ MIN",
+          "matchup": "SAC @ LAC",
           "pts": 12
         },
         {
-          "game_date": "2026-11-14",
-          "matchup": "DAL @ CLE",
-          "pts": 18
-        },
-        {
-          "game_date": "2026-11-15",
-          "matchup": "DAL @ BOS",
-          "pts": 17
-        },
-        {
-          "game_date": "2026-11-18",
-          "matchup": "DAL vs. GSW",
+          "game_date": "2026-10-23",
+          "matchup": "SAC vs. POR",
           "pts": 33
         },
         {
-          "game_date": "2026-11-21",
-          "matchup": "DAL vs. LAC",
+          "game_date": "2026-10-25",
+          "matchup": "SAC vs. MEM",
           "pts": 22
         },
         {
-          "game_date": "2026-11-22",
-          "matchup": "DAL @ UTA",
-          "pts": 28
+          "game_date": "2026-10-27",
+          "matchup": "SAC @ SAS",
+          "pts": 19
         },
         {
-          "game_date": "2026-11-24",
-          "matchup": "DAL @ DEN",
-          "pts": 24
-        },
-        {
-          "game_date": "2026-11-27",
-          "matchup": "DAL @ PHX",
+          "game_date": "2026-10-29",
+          "matchup": "SAC @ NOP",
           "pts": 34
         },
         {
-          "game_date": "2026-11-30",
-          "matchup": "DAL vs. BOS",
-          "pts": 17
-        },
-        {
-          "game_date": "2026-12-02",
-          "matchup": "DAL vs. ORL",
-          "pts": 28
-        },
-        {
-          "game_date": "2026-12-04",
-          "matchup": "DAL vs. SAS",
+          "game_date": "2026-10-31",
+          "matchup": "SAC @ MEM",
           "pts": 38
         },
         {
-          "game_date": "2026-12-10",
-          "matchup": "DAL vs. POR",
+          "game_date": "2026-11-02",
+          "matchup": "SAC @ DAL",
           "pts": 25
+        },
+        {
+          "game_date": "2026-11-04",
+          "matchup": "SAC vs. LAL",
+          "pts": 22
+        },
+        {
+          "game_date": "2026-11-06",
+          "matchup": "SAC vs. SAS",
+          "pts": 22
+        },
+        {
+          "game_date": "2026-11-08",
+          "matchup": "SAC vs. MIA",
+          "pts": 32
+        },
+        {
+          "game_date": "2026-11-10",
+          "matchup": "SAC vs. ORL",
+          "pts": 29
+        },
+        {
+          "game_date": "2026-11-13",
+          "matchup": "SAC vs. POR",
+          "pts": 17
+        },
+        {
+          "game_date": "2026-11-15",
+          "matchup": "SAC vs. OKC",
+          "pts": 26
+        },
+        {
+          "game_date": "2026-11-18",
+          "matchup": "SAC vs. PHX",
+          "pts": 36
+        },
+        {
+          "game_date": "2026-11-20",
+          "matchup": "SAC @ LAL",
+          "pts": 18
+        },
+        {
+          "game_date": "2026-11-21",
+          "matchup": "SAC vs. BOS",
+          "pts": 21
+        },
+        {
+          "game_date": "2026-11-23",
+          "matchup": "SAC vs. SAS",
+          "pts": 12
+        },
+        {
+          "game_date": "2026-11-25",
+          "matchup": "SAC @ GSW",
+          "pts": 22
+        },
+        {
+          "game_date": "2026-11-29",
+          "matchup": "SAC vs. MIN",
+          "pts": 31
+        },
+        {
+          "game_date": "2026-11-30",
+          "matchup": "SAC vs. NOP",
+          "pts": 32
+        },
+        {
+          "game_date": "2026-12-02",
+          "matchup": "SAC @ PHX",
+          "pts": 23
+        },
+        {
+          "game_date": "2026-12-06",
+          "matchup": "SAC @ DEN",
+          "pts": 22
+        },
+        {
+          "game_date": "2026-12-10",
+          "matchup": "SAC vs. MIN",
+          "pts": 29
+        },
+        {
+          "game_date": "2026-12-13",
+          "matchup": "SAC vs. NOP",
+          "pts": 36
         }
       ]
     }

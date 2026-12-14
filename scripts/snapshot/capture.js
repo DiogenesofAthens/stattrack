@@ -22,7 +22,7 @@
 
   const query = (o) => new URLSearchParams(o).toString();
   const get = async (url) => {
-    const res = await fetch(url, { headers: { Accept: "application/json" } });
+    const res = await fetch(url, { headers: { Accept: "application/json" }, signal: AbortSignal.timeout(20000) });
     if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
     return res.json();
   };
