@@ -38,7 +38,7 @@ The planner uses a single salary package on each side. It shows estimated change
 
 ## Refreshing the data
 
-With Chrome installed, run `node scripts/snapshot/refresh.ts` from the project root. The daily Mac job runs `scripts/snapshot/daily.sh` in a disposable checkout. It skips unchanged results, validates changed snapshots, runs tests and a production build, then pushes only the capture and generated data to main. It requires Node 24+, Chrome, Git push access and an active desktop session.
+With Chrome installed, run `node scripts/snapshot/refresh.ts` from the project root. The daily Mac job runs `scripts/snapshot/daily.sh` in a disposable checkout. It skips unchanged results, validates changed snapshots, runs tests and a production build, then pushes only the capture and generated data to main. Because launchd starts a missed run as soon as the Mac wakes, it first waits up to 20 minutes for the network, retries each network step twice, and posts a macOS notification if the run still fails. It requires Node 24+, Chrome, Git push access and an active desktop session.
 
 ### Manual capture
 
