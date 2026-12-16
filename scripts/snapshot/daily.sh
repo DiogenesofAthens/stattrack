@@ -1,31 +1,56 @@
 #!/bin/bash
 # Run in a disposable checkout so a refresh can never stage local work.
 #
-# launchd runs a missed 06:23 start as soon as the Mac wakes, often before the network is
-# back (Dec 15: ERR_NETWORK_CHANGED; Dec 16: npm took 5 minutes and nba.com timed out).
-# So: wait for the network, retry each network step, and post a notification if the run
-# still fails, since the log is the only other place a failure shows.
+# launchd starts this every 30 minutes; it refreshes once a day, the first time after 06:00
+# Central that the Mac is fully awake. A closed Mac on battery wakes for a few seconds at a time
+# ("dark wake"), and launchd runs missed jobs then. The Dec 15 and 16 runs started in a dark wake
+# at 06:28-06:29, froze when the Mac went back to sleep 2-9 seconds later, and failed on a changed
+# network and a timeout.
 set -euo pipefail
 export GIT_TERMINAL_PROMPT=0
+state="$HOME/Library/Application Support/StatTrack"
+today="$(TZ=America/Chicago date +%F)"
+hour="$(TZ=America/Chicago date +%H)"
+
+# Quiet exits: done today, before last night's games are final, or the Mac isn't fully awake
+# (a dark wake has no Graphics capability).
+if [ "$(cat "$state/last-success" 2>/dev/null)" = "$today" ]; then exit 0; fi
+if [ "$((10#$hour))" -lt 6 ]; then exit 0; fi
+if ! pmset -g systemstate | grep -q Graphics; then exit 0; fi
+
+# At most three runs a day, so a bad day stops after three notifications.
+day="" tries=0
+read -r day tries 2>/dev/null < "$state/attempts" || true
+if [ "$day" != "$today" ]; then tries=0; fi
+if [ "$tries" -ge 3 ]; then exit 0; fi
+tries=$((tries + 1))
+mkdir -p "$state"
+echo "$today $tries" > "$state/attempts"
+
+# Keep the Mac from idling to sleep until this script exits.
+caffeinate -i -w $$ &
+
 work="$(mktemp -d)"
 finish() {
   local rc=$?
   rm -rf "$work"
-  if [ "$rc" -ne 0 ]; then
-    osascript -e 'display notification "See ~/Library/Logs/StatTrack-refresh.log" with title "StatTrack refresh failed"' || true
+  if [ "$rc" -eq 0 ]; then
+    echo "$today" > "$state/last-success"
+  else
+    osascript -e "display notification \"Run $tries of 3 today. See ~/Library/Logs/StatTrack-refresh.log\" with title \"StatTrack refresh failed\"" || true
   fi
   exit "$rc"
 }
 trap finish EXIT
-date
+echo "$(date) (run $tries of 3 today)"
 
-# Up to 20 minutes for GitHub and NBA.com to answer. Any HTTP status counts: NBA.com
-# answers curl with 403, which still proves the network is up.
-for i in $(seq 1 40); do
+# Up to 5 minutes for GitHub and NBA.com to answer; a later run tries again. Any HTTP status
+# counts: NBA.com answers curl with 403, which still proves the network is up.
+for i in $(seq 1 10); do
   if curl -sI --max-time 10 -o /dev/null https://github.com && curl -sI --max-time 15 -o /dev/null https://www.nba.com/; then
     break
   fi
-  if [ "$i" -eq 40 ]; then echo "Network not reachable after 20 minutes"; exit 1; fi
+  if [ "$i" -eq 10 ]; then echo "Network not reachable after 5 minutes"; exit 1; fi
   sleep 30
 done
 

@@ -7,7 +7,7 @@ const browser = await chromium.launch({ channel: "chrome", headless: false });
 async function capture(): Promise<RawCapture> {
   try {
     const page = await browser.newPage({ timezoneId: "America/New_York" });
-    // 60 s, not the default 30: the daily run starts right after the Mac wakes, on a slow network.
+    // 60 s, not the default 30, for a slow network.
     await page.goto("https://www.nba.com/stats/leaders", { waitUntil: "domcontentloaded", timeout: 60_000 });
     const script = readFileSync(new URL("./capture.js", import.meta.url), "utf8");
     const result = await page.evaluate<{ text: string; sha256: string }>(script);
