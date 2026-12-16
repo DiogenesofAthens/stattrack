@@ -5,9 +5,9 @@
       "name": "Victor Wembanyama",
       "team": "SAS",
       "alert": "hot",
-      "season_avg_pts": 32.2,
-      "last5_avg_pts": 39,
-      "delta_pct": 21.1
+      "season_avg_pts": 32.4,
+      "last5_avg_pts": 38.8,
+      "delta_pct": 19.8
     },
     {
       "player_id": 1630567,
@@ -15,8 +15,8 @@
       "team": "TOR",
       "alert": "hot",
       "season_avg_pts": 28.7,
-      "last5_avg_pts": 37,
-      "delta_pct": 28.9
+      "last5_avg_pts": 34.6,
+      "delta_pct": 20.6
     },
     {
       "player_id": 1629029,
@@ -42,8 +42,8 @@
       "team": "MIA",
       "alert": "watch",
       "season_avg_pts": 27.9,
-      "last5_avg_pts": 27.2,
-      "delta_pct": -2.5
+      "last5_avg_pts": 25.6,
+      "delta_pct": -8.2
     },
     {
       "player_id": 1628369,
@@ -55,31 +55,22 @@
       "delta_pct": 1.1
     },
     {
+      "player_id": 1642843,
+      "name": "Cooper Flagg",
+      "team": "DAL",
+      "alert": "watch",
+      "season_avg_pts": 25.7,
+      "last5_avg_pts": 28.6,
+      "delta_pct": 11.3
+    },
+    {
       "player_id": 1627750,
       "name": "Jamal Murray",
       "team": "DEN",
       "alert": "watch",
-      "season_avg_pts": 25.9,
-      "last5_avg_pts": 24,
-      "delta_pct": -7.3
-    },
-    {
-      "player_id": 1628378,
-      "name": "Donovan Mitchell",
-      "team": "CLE",
-      "alert": "watch",
       "season_avg_pts": 25.6,
-      "last5_avg_pts": 27.6,
-      "delta_pct": 7.8
-    },
-    {
-      "player_id": 1628973,
-      "name": "Jalen Brunson",
-      "team": "NYK",
-      "alert": "watch",
-      "season_avg_pts": 25.6,
-      "last5_avg_pts": 24.6,
-      "delta_pct": -3.9
+      "last5_avg_pts": 24.4,
+      "delta_pct": -4.7
     },
     {
       "player_id": 1643411,
@@ -89,6 +80,15 @@
       "season_avg_pts": 25.5,
       "last5_avg_pts": 28.4,
       "delta_pct": 11.4
+    },
+    {
+      "player_id": 1628378,
+      "name": "Donovan Mitchell",
+      "team": "CLE",
+      "alert": "watch",
+      "season_avg_pts": 25.5,
+      "last5_avg_pts": 26.8,
+      "delta_pct": 5.1
     }
   ]
 }

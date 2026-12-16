@@ -10,7 +10,7 @@
       "player_id": 1641705,
       "name": "Victor Wembanyama",
       "team": "SAS",
-      "pts": 32.2
+      "pts": 32.4
     },
     {
       "player_id": 1628983,
@@ -37,27 +37,27 @@
       "pts": 26.7
     },
     {
+      "player_id": 1642843,
+      "name": "Cooper Flagg",
+      "team": "DAL",
+      "pts": 25.7
+    },
+    {
       "player_id": 1627750,
       "name": "Jamal Murray",
       "team": "DEN",
-      "pts": 25.9
-    },
-    {
-      "player_id": 1628378,
-      "name": "Donovan Mitchell",
-      "team": "CLE",
-      "pts": 25.6
-    },
-    {
-      "player_id": 1628973,
-      "name": "Jalen Brunson",
-      "team": "NYK",
       "pts": 25.6
     },
     {
       "player_id": 1643411,
       "name": "Darius Acuff Jr.",
       "team": "SAC",
+      "pts": 25.5
+    },
+    {
+      "player_id": 1628378,
+      "name": "Donovan Mitchell",
+      "team": "CLE",
       "pts": 25.5
     }
   ]
