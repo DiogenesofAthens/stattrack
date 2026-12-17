@@ -5,63 +5,63 @@
       "name": "Victor Wembanyama",
       "team": "SAS",
       "alert": "hot",
-      "season_avg_pts": 32.4,
-      "last5_avg_pts": 38.8,
-      "delta_pct": 19.8
+      "season_avg_pts": 32.2,
+      "last5_avg_pts": 37.2,
+      "delta_pct": 15.5
     },
     {
-      "player_id": 1630567,
-      "name": "Scottie Barnes",
-      "team": "TOR",
+      "player_id": 1642843,
+      "name": "Cooper Flagg",
+      "team": "DAL",
       "alert": "hot",
-      "season_avg_pts": 28.7,
-      "last5_avg_pts": 34.6,
-      "delta_pct": 20.6
+      "season_avg_pts": 26,
+      "last5_avg_pts": 32.2,
+      "delta_pct": 23.8
+    },
+    {
+      "player_id": 203507,
+      "name": "Giannis Antetokounmpo",
+      "team": "MIA",
+      "alert": "cold",
+      "season_avg_pts": 27.2,
+      "last5_avg_pts": 22.6,
+      "delta_pct": -16.9
     },
     {
       "player_id": 1629029,
       "name": "Luka Dončić",
       "team": "LAL",
       "alert": "watch",
-      "season_avg_pts": 35.9,
-      "last5_avg_pts": 33.4,
-      "delta_pct": -7
+      "season_avg_pts": 36.1,
+      "last5_avg_pts": 35.6,
+      "delta_pct": -1.4
     },
     {
       "player_id": 1628983,
       "name": "Shai Gilgeous-Alexander",
       "team": "OKC",
       "alert": "watch",
-      "season_avg_pts": 31.3,
-      "last5_avg_pts": 28.8,
-      "delta_pct": -8
+      "season_avg_pts": 31.2,
+      "last5_avg_pts": 28,
+      "delta_pct": -10.3
     },
     {
-      "player_id": 203507,
-      "name": "Giannis Antetokounmpo",
-      "team": "MIA",
+      "player_id": 1630567,
+      "name": "Scottie Barnes",
+      "team": "TOR",
       "alert": "watch",
-      "season_avg_pts": 27.9,
-      "last5_avg_pts": 25.6,
-      "delta_pct": -8.2
+      "season_avg_pts": 28.1,
+      "last5_avg_pts": 29.8,
+      "delta_pct": 6
     },
     {
       "player_id": 1628369,
       "name": "Jayson Tatum",
       "team": "BOS",
       "alert": "watch",
-      "season_avg_pts": 26.7,
-      "last5_avg_pts": 27,
-      "delta_pct": 1.1
-    },
-    {
-      "player_id": 1642843,
-      "name": "Cooper Flagg",
-      "team": "DAL",
-      "alert": "watch",
-      "season_avg_pts": 25.7,
-      "last5_avg_pts": 28.6,
-      "delta_pct": 11.3
+      "season_avg_pts": 27.1,
+      "last5_avg_pts": 29.8,
+      "delta_pct": 10
     },
     {
       "player_id": 1627750,
@@ -73,22 +73,22 @@
       "delta_pct": -4.7
     },
     {
-      "player_id": 1643411,
-      "name": "Darius Acuff Jr.",
-      "team": "SAC",
+      "player_id": 1626164,
+      "name": "Devin Booker",
+      "team": "PHX",
       "alert": "watch",
-      "season_avg_pts": 25.5,
-      "last5_avg_pts": 28.4,
-      "delta_pct": 11.4
+      "season_avg_pts": 25.4,
+      "last5_avg_pts": 29,
+      "delta_pct": 14.2
     },
     {
-      "player_id": 1628378,
-      "name": "Donovan Mitchell",
-      "team": "CLE",
+      "player_id": 1630559,
+      "name": "Austin Reaves",
+      "team": "LAL",
       "alert": "watch",
-      "season_avg_pts": 25.5,
-      "last5_avg_pts": 26.8,
-      "delta_pct": 5.1
+      "season_avg_pts": 25.4,
+      "last5_avg_pts": 29,
+      "delta_pct": 14.2
     }
   ]
 }
