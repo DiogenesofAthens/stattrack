@@ -37,16 +37,16 @@
       "pts": 27.1
     },
     {
-      "player_id": 1642843,
-      "name": "Cooper Flagg",
-      "team": "DAL",
-      "pts": 26
-    },
-    {
       "player_id": 1627750,
       "name": "Jamal Murray",
       "team": "DEN",
-      "pts": 25.6
+      "pts": 25.9
+    },
+    {
+      "player_id": 1642843,
+      "name": "Cooper Flagg",
+      "team": "DAL",
+      "pts": 25.8
     },
     {
       "player_id": 1626164,
