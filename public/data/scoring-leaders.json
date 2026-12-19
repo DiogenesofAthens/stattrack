@@ -4,19 +4,19 @@
       "player_id": 1629029,
       "name": "Luka Dončić",
       "team": "LAL",
-      "pts": 36.1
+      "pts": 36.4
     },
     {
       "player_id": 1641705,
       "name": "Victor Wembanyama",
       "team": "SAS",
-      "pts": 32.2
+      "pts": 32
     },
     {
       "player_id": 1628983,
       "name": "Shai Gilgeous-Alexander",
       "team": "OKC",
-      "pts": 31.2
+      "pts": 30.7
     },
     {
       "player_id": 1630567,
@@ -25,22 +25,28 @@
       "pts": 28.1
     },
     {
-      "player_id": 203507,
-      "name": "Giannis Antetokounmpo",
-      "team": "MIA",
-      "pts": 27.2
-    },
-    {
       "player_id": 1628369,
       "name": "Jayson Tatum",
       "team": "BOS",
-      "pts": 27.1
+      "pts": 27.4
+    },
+    {
+      "player_id": 203507,
+      "name": "Giannis Antetokounmpo",
+      "team": "MIA",
+      "pts": 27.3
     },
     {
       "player_id": 1627750,
       "name": "Jamal Murray",
       "team": "DEN",
       "pts": 25.9
+    },
+    {
+      "player_id": 1630559,
+      "name": "Austin Reaves",
+      "team": "LAL",
+      "pts": 25.8
     },
     {
       "player_id": 1642843,
@@ -52,13 +58,7 @@
       "player_id": 1626164,
       "name": "Devin Booker",
       "team": "PHX",
-      "pts": 25.4
-    },
-    {
-      "player_id": 1630559,
-      "name": "Austin Reaves",
-      "team": "LAL",
-      "pts": 25.4
+      "pts": 25.7
     }
   ]
 }
