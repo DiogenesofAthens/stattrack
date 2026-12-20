@@ -37,22 +37,22 @@
       "pts": 27.3
     },
     {
+      "player_id": 1642843,
+      "name": "Cooper Flagg",
+      "team": "DAL",
+      "pts": 26.6
+    },
+    {
       "player_id": 1627750,
       "name": "Jamal Murray",
       "team": "DEN",
-      "pts": 25.9
+      "pts": 26
     },
     {
       "player_id": 1630559,
       "name": "Austin Reaves",
       "team": "LAL",
-      "pts": 25.8
-    },
-    {
-      "player_id": 1642843,
-      "name": "Cooper Flagg",
-      "team": "DAL",
-      "pts": 25.8
+      "pts": 25.9
     },
     {
       "player_id": 1626164,
