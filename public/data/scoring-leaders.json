@@ -10,13 +10,13 @@
       "player_id": 1641705,
       "name": "Victor Wembanyama",
       "team": "SAS",
-      "pts": 32
+      "pts": 31.9
     },
     {
       "player_id": 1628983,
       "name": "Shai Gilgeous-Alexander",
       "team": "OKC",
-      "pts": 30.7
+      "pts": 30.9
     },
     {
       "player_id": 1630567,
@@ -28,13 +28,13 @@
       "player_id": 1628369,
       "name": "Jayson Tatum",
       "team": "BOS",
-      "pts": 27.4
+      "pts": 27.7
     },
     {
       "player_id": 203507,
       "name": "Giannis Antetokounmpo",
       "team": "MIA",
-      "pts": 27.3
+      "pts": 27.5
     },
     {
       "player_id": 1642843,
@@ -49,16 +49,16 @@
       "pts": 26
     },
     {
+      "player_id": 1626164,
+      "name": "Devin Booker",
+      "team": "PHX",
+      "pts": 26
+    },
+    {
       "player_id": 1630559,
       "name": "Austin Reaves",
       "team": "LAL",
       "pts": 25.9
-    },
-    {
-      "player_id": 1626164,
-      "name": "Devin Booker",
-      "team": "PHX",
-      "pts": 25.7
     }
   ]
 }
