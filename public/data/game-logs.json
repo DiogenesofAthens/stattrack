@@ -117,6 +117,11 @@
           "game_date": "2026-12-18",
           "matchup": "LAL @ MIN",
           "pts": 42
+        },
+        {
+          "game_date": "2026-12-21",
+          "matchup": "LAL vs. IND",
+          "pts": 39
         }
       ]
     },
@@ -777,6 +782,11 @@
           "game_date": "2026-12-20",
           "matchup": "MIA vs. SAC",
           "pts": 33
+        },
+        {
+          "game_date": "2026-12-21",
+          "matchup": "MIA vs. CHI",
+          "pts": 24
         }
       ]
     },
@@ -912,136 +922,6 @@
           "game_date": "2026-12-19",
           "matchup": "DAL vs. CHI",
           "pts": 48
-        }
-      ]
-    },
-    {
-      "player_id": 1627750,
-      "games": [
-        {
-          "game_date": "2026-10-22",
-          "matchup": "DEN @ OKC",
-          "pts": 6
-        },
-        {
-          "game_date": "2026-10-24",
-          "matchup": "DEN vs. NOP",
-          "pts": 42
-        },
-        {
-          "game_date": "2026-10-26",
-          "matchup": "DEN vs. GSW",
-          "pts": 19
-        },
-        {
-          "game_date": "2026-10-28",
-          "matchup": "DEN @ NOP",
-          "pts": 23
-        },
-        {
-          "game_date": "2026-10-30",
-          "matchup": "DEN @ PHX",
-          "pts": 39
-        },
-        {
-          "game_date": "2026-11-02",
-          "matchup": "DEN vs. POR",
-          "pts": 35
-        },
-        {
-          "game_date": "2026-11-04",
-          "matchup": "DEN vs. TOR",
-          "pts": 14
-        },
-        {
-          "game_date": "2026-11-07",
-          "matchup": "DEN @ IND",
-          "pts": 16
-        },
-        {
-          "game_date": "2026-11-09",
-          "matchup": "DEN @ HOU",
-          "pts": 38
-        },
-        {
-          "game_date": "2026-11-11",
-          "matchup": "DEN @ MEM",
-          "pts": 30
-        },
-        {
-          "game_date": "2026-11-14",
-          "matchup": "DEN @ NOP",
-          "pts": 23
-        },
-        {
-          "game_date": "2026-11-16",
-          "matchup": "DEN vs. PHX",
-          "pts": 28
-        },
-        {
-          "game_date": "2026-11-18",
-          "matchup": "DEN vs. BOS",
-          "pts": 21
-        },
-        {
-          "game_date": "2026-11-20",
-          "matchup": "DEN vs. HOU",
-          "pts": 14
-        },
-        {
-          "game_date": "2026-11-22",
-          "matchup": "DEN @ CHI",
-          "pts": 45
-        },
-        {
-          "game_date": "2026-11-24",
-          "matchup": "DEN vs. DAL",
-          "pts": 20
-        },
-        {
-          "game_date": "2026-11-27",
-          "matchup": "DEN @ UTA",
-          "pts": 36
-        },
-        {
-          "game_date": "2026-11-29",
-          "matchup": "DEN @ TOR",
-          "pts": 18
-        },
-        {
-          "game_date": "2026-12-02",
-          "matchup": "DEN @ PHI",
-          "pts": 39
-        },
-        {
-          "game_date": "2026-12-06",
-          "matchup": "DEN vs. SAC",
-          "pts": 15
-        },
-        {
-          "game_date": "2026-12-10",
-          "matchup": "DEN @ GSW",
-          "pts": 17
-        },
-        {
-          "game_date": "2026-12-12",
-          "matchup": "DEN @ UTA",
-          "pts": 31
-        },
-        {
-          "game_date": "2026-12-15",
-          "matchup": "DEN @ POR",
-          "pts": 20
-        },
-        {
-          "game_date": "2026-12-17",
-          "matchup": "DEN vs. ATL",
-          "pts": 33
-        },
-        {
-          "game_date": "2026-12-19",
-          "matchup": "DEN vs. LAL",
-          "pts": 29
         }
       ]
     },
@@ -1187,6 +1067,146 @@
           "game_date": "2026-12-20",
           "matchup": "PHX @ MEM",
           "pts": 35
+        },
+        {
+          "game_date": "2026-12-21",
+          "matchup": "PHX @ MIN",
+          "pts": 40
+        }
+      ]
+    },
+    {
+      "player_id": 1627750,
+      "games": [
+        {
+          "game_date": "2026-10-22",
+          "matchup": "DEN @ OKC",
+          "pts": 6
+        },
+        {
+          "game_date": "2026-10-24",
+          "matchup": "DEN vs. NOP",
+          "pts": 42
+        },
+        {
+          "game_date": "2026-10-26",
+          "matchup": "DEN vs. GSW",
+          "pts": 19
+        },
+        {
+          "game_date": "2026-10-28",
+          "matchup": "DEN @ NOP",
+          "pts": 23
+        },
+        {
+          "game_date": "2026-10-30",
+          "matchup": "DEN @ PHX",
+          "pts": 39
+        },
+        {
+          "game_date": "2026-11-02",
+          "matchup": "DEN vs. POR",
+          "pts": 35
+        },
+        {
+          "game_date": "2026-11-04",
+          "matchup": "DEN vs. TOR",
+          "pts": 14
+        },
+        {
+          "game_date": "2026-11-07",
+          "matchup": "DEN @ IND",
+          "pts": 16
+        },
+        {
+          "game_date": "2026-11-09",
+          "matchup": "DEN @ HOU",
+          "pts": 38
+        },
+        {
+          "game_date": "2026-11-11",
+          "matchup": "DEN @ MEM",
+          "pts": 30
+        },
+        {
+          "game_date": "2026-11-14",
+          "matchup": "DEN @ NOP",
+          "pts": 23
+        },
+        {
+          "game_date": "2026-11-16",
+          "matchup": "DEN vs. PHX",
+          "pts": 28
+        },
+        {
+          "game_date": "2026-11-18",
+          "matchup": "DEN vs. BOS",
+          "pts": 21
+        },
+        {
+          "game_date": "2026-11-20",
+          "matchup": "DEN vs. HOU",
+          "pts": 14
+        },
+        {
+          "game_date": "2026-11-22",
+          "matchup": "DEN @ CHI",
+          "pts": 45
+        },
+        {
+          "game_date": "2026-11-24",
+          "matchup": "DEN vs. DAL",
+          "pts": 20
+        },
+        {
+          "game_date": "2026-11-27",
+          "matchup": "DEN @ UTA",
+          "pts": 36
+        },
+        {
+          "game_date": "2026-11-29",
+          "matchup": "DEN @ TOR",
+          "pts": 18
+        },
+        {
+          "game_date": "2026-12-02",
+          "matchup": "DEN @ PHI",
+          "pts": 39
+        },
+        {
+          "game_date": "2026-12-06",
+          "matchup": "DEN vs. SAC",
+          "pts": 15
+        },
+        {
+          "game_date": "2026-12-10",
+          "matchup": "DEN @ GSW",
+          "pts": 17
+        },
+        {
+          "game_date": "2026-12-12",
+          "matchup": "DEN @ UTA",
+          "pts": 31
+        },
+        {
+          "game_date": "2026-12-15",
+          "matchup": "DEN @ POR",
+          "pts": 20
+        },
+        {
+          "game_date": "2026-12-17",
+          "matchup": "DEN vs. ATL",
+          "pts": 33
+        },
+        {
+          "game_date": "2026-12-19",
+          "matchup": "DEN vs. LAL",
+          "pts": 29
+        },
+        {
+          "game_date": "2026-12-21",
+          "matchup": "DEN @ LAC",
+          "pts": 15
         }
       ]
     },
@@ -1302,6 +1322,11 @@
           "game_date": "2026-12-19",
           "matchup": "LAL @ DEN",
           "pts": 27
+        },
+        {
+          "game_date": "2026-12-21",
+          "matchup": "LAL vs. IND",
+          "pts": 16
         }
       ]
     }

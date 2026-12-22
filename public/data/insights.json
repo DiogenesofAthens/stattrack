@@ -23,27 +23,18 @@
       "name": "Devin Booker",
       "team": "PHX",
       "alert": "hot",
-      "season_avg_pts": 26,
-      "last5_avg_pts": 32.8,
-      "delta_pct": 26.2
-    },
-    {
-      "player_id": 1630559,
-      "name": "Austin Reaves",
-      "team": "LAL",
-      "alert": "hot",
-      "season_avg_pts": 25.9,
-      "last5_avg_pts": 32.4,
-      "delta_pct": 25.1
+      "season_avg_pts": 26.5,
+      "last5_avg_pts": 36.4,
+      "delta_pct": 37.4
     },
     {
       "player_id": 1629029,
       "name": "Luka Dončić",
       "team": "LAL",
       "alert": "watch",
-      "season_avg_pts": 36.4,
-      "last5_avg_pts": 36.4,
-      "delta_pct": 0
+      "season_avg_pts": 36.5,
+      "last5_avg_pts": 39,
+      "delta_pct": 6.8
     },
     {
       "player_id": 1641705,
@@ -77,18 +68,27 @@
       "name": "Giannis Antetokounmpo",
       "team": "MIA",
       "alert": "watch",
-      "season_avg_pts": 27.5,
-      "last5_avg_pts": 25.2,
-      "delta_pct": -8.4
+      "season_avg_pts": 27.4,
+      "last5_avg_pts": 25.4,
+      "delta_pct": -7.3
     },
     {
       "player_id": 1627750,
       "name": "Jamal Murray",
       "team": "DEN",
       "alert": "watch",
-      "season_avg_pts": 26,
-      "last5_avg_pts": 26,
+      "season_avg_pts": 25.6,
+      "last5_avg_pts": 25.6,
       "delta_pct": 0
+    },
+    {
+      "player_id": 1630559,
+      "name": "Austin Reaves",
+      "team": "LAL",
+      "alert": "watch",
+      "season_avg_pts": 25.4,
+      "last5_avg_pts": 28.8,
+      "delta_pct": 13.4
     }
   ]
 }

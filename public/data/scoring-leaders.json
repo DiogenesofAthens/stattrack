@@ -4,7 +4,7 @@
       "player_id": 1629029,
       "name": "Luka Dončić",
       "team": "LAL",
-      "pts": 36.4
+      "pts": 36.5
     },
     {
       "player_id": 1641705,
@@ -34,7 +34,7 @@
       "player_id": 203507,
       "name": "Giannis Antetokounmpo",
       "team": "MIA",
-      "pts": 27.5
+      "pts": 27.4
     },
     {
       "player_id": 1642843,
@@ -43,22 +43,22 @@
       "pts": 26.6
     },
     {
-      "player_id": 1627750,
-      "name": "Jamal Murray",
-      "team": "DEN",
-      "pts": 26
-    },
-    {
       "player_id": 1626164,
       "name": "Devin Booker",
       "team": "PHX",
-      "pts": 26
+      "pts": 26.5
+    },
+    {
+      "player_id": 1627750,
+      "name": "Jamal Murray",
+      "team": "DEN",
+      "pts": 25.6
     },
     {
       "player_id": 1630559,
       "name": "Austin Reaves",
       "team": "LAL",
-      "pts": 25.9
+      "pts": 25.4
     }
   ]
 }
