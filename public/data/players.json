@@ -30,27 +30,14 @@
       "player_id": 1628983,
       "name": "Shai Gilgeous-Alexander",
       "team": "OKC",
-      "gp": 27,
+      "gp": 28,
       "pts": 30.9,
-      "reb": 4.2,
-      "ast": 5.2,
-      "fg_pct": 0.462,
+      "reb": 4.1,
+      "ast": 5.1,
+      "fg_pct": 0.459,
       "fg3_pct": 0.355,
-      "ft_pct": 0.849,
+      "ft_pct": 0.856,
       "rank": 3
-    },
-    {
-      "player_id": 1630567,
-      "name": "Scottie Barnes",
-      "team": "TOR",
-      "gp": 20,
-      "pts": 28.1,
-      "reb": 6.8,
-      "ast": 5.6,
-      "fg_pct": 0.507,
-      "fg3_pct": 0.286,
-      "ft_pct": 0.742,
-      "rank": 4
     },
     {
       "player_id": 1628369,
@@ -63,7 +50,7 @@
       "fg_pct": 0.433,
       "fg3_pct": 0.36,
       "ft_pct": 0.839,
-      "rank": 5
+      "rank": 4
     },
     {
       "player_id": 203507,
@@ -76,20 +63,20 @@
       "fg_pct": 0.599,
       "fg3_pct": 0.264,
       "ft_pct": 0.612,
-      "rank": 6
+      "rank": 5
     },
     {
       "player_id": 1642843,
       "name": "Cooper Flagg",
       "team": "DAL",
-      "gp": 26,
-      "pts": 26.6,
-      "reb": 6.8,
+      "gp": 27,
+      "pts": 26.7,
+      "reb": 6.9,
       "ast": 7.7,
-      "fg_pct": 0.487,
-      "fg3_pct": 0.3,
+      "fg_pct": 0.489,
+      "fg3_pct": 0.307,
       "ft_pct": 0.878,
-      "rank": 7
+      "rank": 6
     },
     {
       "player_id": 1626164,
@@ -102,7 +89,7 @@
       "fg_pct": 0.453,
       "fg3_pct": 0.344,
       "ft_pct": 0.886,
-      "rank": 8
+      "rank": 7
     },
     {
       "player_id": 1627750,
@@ -115,7 +102,7 @@
       "fg_pct": 0.498,
       "fg3_pct": 0.429,
       "ft_pct": 0.897,
-      "rank": 9
+      "rank": 8
     },
     {
       "player_id": 1630559,
@@ -128,6 +115,19 @@
       "fg_pct": 0.476,
       "fg3_pct": 0.367,
       "ft_pct": 0.888,
+      "rank": 9
+    },
+    {
+      "player_id": 1628973,
+      "name": "Jalen Brunson",
+      "team": "NYK",
+      "gp": 28,
+      "pts": 25.4,
+      "reb": 2.9,
+      "ast": 6,
+      "fg_pct": 0.428,
+      "fg3_pct": 0.354,
+      "ft_pct": 0.798,
       "rank": 10
     }
   ]

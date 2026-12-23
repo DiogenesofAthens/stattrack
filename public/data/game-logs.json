@@ -407,111 +407,11 @@
           "game_date": "2026-12-20",
           "matchup": "OKC @ ATL",
           "pts": 34
-        }
-      ]
-    },
-    {
-      "player_id": 1630567,
-      "games": [
-        {
-          "game_date": "2026-10-21",
-          "matchup": "TOR vs. CHI",
-          "pts": 23
         },
         {
-          "game_date": "2026-10-23",
-          "matchup": "TOR @ WAS",
-          "pts": 28
-        },
-        {
-          "game_date": "2026-10-25",
-          "matchup": "TOR @ MIN",
-          "pts": 0
-        },
-        {
-          "game_date": "2026-10-28",
-          "matchup": "TOR vs. ORL",
-          "pts": 28
-        },
-        {
-          "game_date": "2026-10-30",
-          "matchup": "TOR vs. ORL",
-          "pts": 41
-        },
-        {
-          "game_date": "2026-11-01",
-          "matchup": "TOR @ LAL",
-          "pts": 29
-        },
-        {
-          "game_date": "2026-11-02",
-          "matchup": "TOR @ LAC",
-          "pts": 22
-        },
-        {
-          "game_date": "2026-11-04",
-          "matchup": "TOR @ DEN",
-          "pts": 17
-        },
-        {
-          "game_date": "2026-11-15",
-          "matchup": "TOR vs. NYK",
-          "pts": 30
-        },
-        {
-          "game_date": "2026-11-17",
-          "matchup": "TOR vs. NYK",
-          "pts": 20
-        },
-        {
-          "game_date": "2026-11-20",
-          "matchup": "TOR @ DET",
-          "pts": 29
-        },
-        {
-          "game_date": "2026-11-23",
-          "matchup": "TOR vs. MIL",
+          "game_date": "2026-12-22",
+          "matchup": "OKC vs. DET",
           "pts": 31
-        },
-        {
-          "game_date": "2026-11-27",
-          "matchup": "TOR vs. BKN",
-          "pts": 34
-        },
-        {
-          "game_date": "2026-11-29",
-          "matchup": "TOR vs. DEN",
-          "pts": 41
-        },
-        {
-          "game_date": "2026-12-01",
-          "matchup": "TOR @ HOU",
-          "pts": 39
-        },
-        {
-          "game_date": "2026-12-07",
-          "matchup": "TOR vs. CHA",
-          "pts": 54
-        },
-        {
-          "game_date": "2026-12-10",
-          "matchup": "TOR @ MIL",
-          "pts": 27
-        },
-        {
-          "game_date": "2026-12-13",
-          "matchup": "TOR @ OKC",
-          "pts": 24
-        },
-        {
-          "game_date": "2026-12-14",
-          "matchup": "TOR @ CHA",
-          "pts": 29
-        },
-        {
-          "game_date": "2026-12-16",
-          "matchup": "TOR vs. SAS",
-          "pts": 15
         }
       ]
     },
@@ -922,6 +822,11 @@
           "game_date": "2026-12-19",
           "matchup": "DAL vs. CHI",
           "pts": 48
+        },
+        {
+          "game_date": "2026-12-22",
+          "matchup": "DAL @ GSW",
+          "pts": 29
         }
       ]
     },
@@ -1327,6 +1232,151 @@
           "game_date": "2026-12-21",
           "matchup": "LAL vs. IND",
           "pts": 16
+        }
+      ]
+    },
+    {
+      "player_id": 1628973,
+      "games": [
+        {
+          "game_date": "2026-10-20",
+          "matchup": "NYK vs. PHI",
+          "pts": 21
+        },
+        {
+          "game_date": "2026-10-23",
+          "matchup": "NYK @ BOS",
+          "pts": 19
+        },
+        {
+          "game_date": "2026-10-25",
+          "matchup": "NYK vs. ORL",
+          "pts": 28
+        },
+        {
+          "game_date": "2026-10-27",
+          "matchup": "NYK vs. DET",
+          "pts": 23
+        },
+        {
+          "game_date": "2026-10-28",
+          "matchup": "NYK @ CHI",
+          "pts": 38
+        },
+        {
+          "game_date": "2026-10-30",
+          "matchup": "NYK @ PHI",
+          "pts": 24
+        },
+        {
+          "game_date": "2026-11-02",
+          "matchup": "NYK vs. BKN",
+          "pts": 19
+        },
+        {
+          "game_date": "2026-11-04",
+          "matchup": "NYK vs. CHI",
+          "pts": 33
+        },
+        {
+          "game_date": "2026-11-07",
+          "matchup": "NYK @ CLE",
+          "pts": 31
+        },
+        {
+          "game_date": "2026-11-10",
+          "matchup": "NYK vs. MIL",
+          "pts": 23
+        },
+        {
+          "game_date": "2026-11-11",
+          "matchup": "NYK vs. CLE",
+          "pts": 27
+        },
+        {
+          "game_date": "2026-11-13",
+          "matchup": "NYK @ IND",
+          "pts": 33
+        },
+        {
+          "game_date": "2026-11-15",
+          "matchup": "NYK @ TOR",
+          "pts": 28
+        },
+        {
+          "game_date": "2026-11-17",
+          "matchup": "NYK @ TOR",
+          "pts": 31
+        },
+        {
+          "game_date": "2026-11-19",
+          "matchup": "NYK @ MIN",
+          "pts": 21
+        },
+        {
+          "game_date": "2026-11-21",
+          "matchup": "NYK vs. POR",
+          "pts": 30
+        },
+        {
+          "game_date": "2026-11-22",
+          "matchup": "NYK vs. IND",
+          "pts": 22
+        },
+        {
+          "game_date": "2026-11-25",
+          "matchup": "NYK vs. CLE",
+          "pts": 19
+        },
+        {
+          "game_date": "2026-11-27",
+          "matchup": "NYK vs. MIA",
+          "pts": 27
+        },
+        {
+          "game_date": "2026-11-29",
+          "matchup": "NYK vs. ATL",
+          "pts": 20
+        },
+        {
+          "game_date": "2026-12-01",
+          "matchup": "NYK @ CHI",
+          "pts": 27
+        },
+        {
+          "game_date": "2026-12-02",
+          "matchup": "NYK @ MIL",
+          "pts": 13
+        },
+        {
+          "game_date": "2026-12-06",
+          "matchup": "NYK vs. WAS",
+          "pts": 37
+        },
+        {
+          "game_date": "2026-12-10",
+          "matchup": "NYK @ CHA",
+          "pts": 22
+        },
+        {
+          "game_date": "2026-12-12",
+          "matchup": "NYK @ MIA",
+          "pts": 24
+        },
+        {
+          "game_date": "2026-12-14",
+          "matchup": "NYK @ HOU",
+          "pts": 17
+        },
+        {
+          "game_date": "2026-12-16",
+          "matchup": "NYK @ NOP",
+          "pts": 25
+        },
+        {
+          "game_date": "2026-12-18",
+          "matchup": "NYK @ WAS",
+          "pts": 28
         }
       ]
     }

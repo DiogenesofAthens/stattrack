@@ -19,12 +19,6 @@
       "pts": 30.9
     },
     {
-      "player_id": 1630567,
-      "name": "Scottie Barnes",
-      "team": "TOR",
-      "pts": 28.1
-    },
-    {
       "player_id": 1628369,
       "name": "Jayson Tatum",
       "team": "BOS",
@@ -40,7 +34,7 @@
       "player_id": 1642843,
       "name": "Cooper Flagg",
       "team": "DAL",
-      "pts": 26.6
+      "pts": 26.7
     },
     {
       "player_id": 1626164,
@@ -58,6 +52,12 @@
       "player_id": 1630559,
       "name": "Austin Reaves",
       "team": "LAL",
+      "pts": 25.4
+    },
+    {
+      "player_id": 1628973,
+      "name": "Jalen Brunson",
+      "team": "NYK",
       "pts": 25.4
     }
   ]

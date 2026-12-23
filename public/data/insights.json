@@ -14,9 +14,9 @@
       "name": "Cooper Flagg",
       "team": "DAL",
       "alert": "hot",
-      "season_avg_pts": 26.6,
-      "last5_avg_pts": 32.4,
-      "delta_pct": 21.8
+      "season_avg_pts": 26.7,
+      "last5_avg_pts": 33.2,
+      "delta_pct": 24.3
     },
     {
       "player_id": 1626164,
@@ -51,17 +51,8 @@
       "team": "OKC",
       "alert": "watch",
       "season_avg_pts": 30.9,
-      "last5_avg_pts": 27.6,
-      "delta_pct": -10.7
-    },
-    {
-      "player_id": 1630567,
-      "name": "Scottie Barnes",
-      "team": "TOR",
-      "alert": "watch",
-      "season_avg_pts": 28.1,
-      "last5_avg_pts": 29.8,
-      "delta_pct": 6
+      "last5_avg_pts": 28.8,
+      "delta_pct": -6.8
     },
     {
       "player_id": 203507,
@@ -89,6 +80,15 @@
       "season_avg_pts": 25.4,
       "last5_avg_pts": 28.8,
       "delta_pct": 13.4
+    },
+    {
+      "player_id": 1628973,
+      "name": "Jalen Brunson",
+      "team": "NYK",
+      "alert": "watch",
+      "season_avg_pts": 25.4,
+      "last5_avg_pts": 23.2,
+      "delta_pct": -8.7
     }
   ]
 }
