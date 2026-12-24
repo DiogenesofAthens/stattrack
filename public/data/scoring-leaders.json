@@ -4,19 +4,19 @@
       "player_id": 1629029,
       "name": "Luka Dončić",
       "team": "LAL",
-      "pts": 36.5
+      "pts": 36
     },
     {
       "player_id": 1641705,
       "name": "Victor Wembanyama",
       "team": "SAS",
-      "pts": 31.9
+      "pts": 31.6
     },
     {
       "player_id": 1628983,
       "name": "Shai Gilgeous-Alexander",
       "team": "OKC",
-      "pts": 30.9
+      "pts": 30.5
     },
     {
       "player_id": 1628369,
@@ -34,7 +34,7 @@
       "player_id": 1642843,
       "name": "Cooper Flagg",
       "team": "DAL",
-      "pts": 26.7
+      "pts": 27.1
     },
     {
       "player_id": 1626164,
@@ -46,19 +46,19 @@
       "player_id": 1627750,
       "name": "Jamal Murray",
       "team": "DEN",
-      "pts": 25.6
-    },
-    {
-      "player_id": 1630559,
-      "name": "Austin Reaves",
-      "team": "LAL",
-      "pts": 25.4
+      "pts": 26.1
     },
     {
       "player_id": 1628973,
       "name": "Jalen Brunson",
       "team": "NYK",
-      "pts": 25.4
+      "pts": 25.5
+    },
+    {
+      "player_id": 1630559,
+      "name": "Austin Reaves",
+      "team": "LAL",
+      "pts": 25.1
     }
   ]
 }

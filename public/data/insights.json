@@ -6,17 +6,17 @@
       "team": "BOS",
       "alert": "hot",
       "season_avg_pts": 27.7,
-      "last5_avg_pts": 35,
-      "delta_pct": 26.4
+      "last5_avg_pts": 33.6,
+      "delta_pct": 21.3
     },
     {
       "player_id": 1642843,
       "name": "Cooper Flagg",
       "team": "DAL",
       "alert": "hot",
-      "season_avg_pts": 26.7,
-      "last5_avg_pts": 33.2,
-      "delta_pct": 24.3
+      "season_avg_pts": 27.1,
+      "last5_avg_pts": 34,
+      "delta_pct": 25.5
     },
     {
       "player_id": 1626164,
@@ -24,35 +24,35 @@
       "team": "PHX",
       "alert": "hot",
       "season_avg_pts": 26.5,
-      "last5_avg_pts": 36.4,
-      "delta_pct": 37.4
+      "last5_avg_pts": 35,
+      "delta_pct": 32.1
     },
     {
       "player_id": 1629029,
       "name": "Luka Dončić",
       "team": "LAL",
       "alert": "watch",
-      "season_avg_pts": 36.5,
-      "last5_avg_pts": 39,
-      "delta_pct": 6.8
+      "season_avg_pts": 36,
+      "last5_avg_pts": 34.8,
+      "delta_pct": -3.3
     },
     {
       "player_id": 1641705,
       "name": "Victor Wembanyama",
       "team": "SAS",
       "alert": "watch",
-      "season_avg_pts": 31.9,
-      "last5_avg_pts": 33.2,
-      "delta_pct": 4.1
+      "season_avg_pts": 31.6,
+      "last5_avg_pts": 29,
+      "delta_pct": -8.2
     },
     {
       "player_id": 1628983,
       "name": "Shai Gilgeous-Alexander",
       "team": "OKC",
       "alert": "watch",
-      "season_avg_pts": 30.9,
-      "last5_avg_pts": 28.8,
-      "delta_pct": -6.8
+      "season_avg_pts": 30.5,
+      "last5_avg_pts": 26.4,
+      "delta_pct": -13.4
     },
     {
       "player_id": 203507,
@@ -68,27 +68,27 @@
       "name": "Jamal Murray",
       "team": "DEN",
       "alert": "watch",
-      "season_avg_pts": 25.6,
-      "last5_avg_pts": 25.6,
-      "delta_pct": 0
-    },
-    {
-      "player_id": 1630559,
-      "name": "Austin Reaves",
-      "team": "LAL",
-      "alert": "watch",
-      "season_avg_pts": 25.4,
-      "last5_avg_pts": 28.8,
-      "delta_pct": 13.4
+      "season_avg_pts": 26.1,
+      "last5_avg_pts": 27.2,
+      "delta_pct": 4.2
     },
     {
       "player_id": 1628973,
       "name": "Jalen Brunson",
       "team": "NYK",
       "alert": "watch",
-      "season_avg_pts": 25.4,
-      "last5_avg_pts": 23.2,
-      "delta_pct": -8.7
+      "season_avg_pts": 25.5,
+      "last5_avg_pts": 24.6,
+      "delta_pct": -3.5
+    },
+    {
+      "player_id": 1630559,
+      "name": "Austin Reaves",
+      "team": "LAL",
+      "alert": "watch",
+      "season_avg_pts": 25.1,
+      "last5_avg_pts": 26.2,
+      "delta_pct": 4.4
     }
   ]
 }

@@ -122,6 +122,11 @@
           "game_date": "2026-12-21",
           "matchup": "LAL vs. IND",
           "pts": 39
+        },
+        {
+          "game_date": "2026-12-23",
+          "matchup": "LAL vs. DEN",
+          "pts": 24
         }
       ]
     },
@@ -267,6 +272,11 @@
           "game_date": "2026-12-20",
           "matchup": "SAS @ NOP",
           "pts": 27
+        },
+        {
+          "game_date": "2026-12-23",
+          "matchup": "SAS @ BKN",
+          "pts": 25
         }
       ]
     },
@@ -412,6 +422,11 @@
           "game_date": "2026-12-22",
           "matchup": "OKC vs. DET",
           "pts": 31
+        },
+        {
+          "game_date": "2026-12-23",
+          "matchup": "OKC @ NOP",
+          "pts": 20
         }
       ]
     },
@@ -547,6 +562,11 @@
           "game_date": "2026-12-20",
           "matchup": "BOS vs. DET",
           "pts": 35
+        },
+        {
+          "game_date": "2026-12-23",
+          "matchup": "BOS vs. POR",
+          "pts": 26
         }
       ]
     },
@@ -687,6 +707,11 @@
           "game_date": "2026-12-21",
           "matchup": "MIA vs. CHI",
           "pts": 24
+        },
+        {
+          "game_date": "2026-12-23",
+          "matchup": "MIA vs. CHI",
+          "pts": 28
         }
       ]
     },
@@ -827,6 +852,11 @@
           "game_date": "2026-12-22",
           "matchup": "DAL @ GSW",
           "pts": 29
+        },
+        {
+          "game_date": "2026-12-23",
+          "matchup": "DAL @ SAC",
+          "pts": 39
         }
       ]
     },
@@ -977,6 +1007,11 @@
           "game_date": "2026-12-21",
           "matchup": "PHX @ MIN",
           "pts": 40
+        },
+        {
+          "game_date": "2026-12-23",
+          "matchup": "PHX vs. IND",
+          "pts": 26
         }
       ]
     },
@@ -1112,126 +1147,11 @@
           "game_date": "2026-12-21",
           "matchup": "DEN @ LAC",
           "pts": 15
-        }
-      ]
-    },
-    {
-      "player_id": 1630559,
-      "games": [
-        {
-          "game_date": "2026-10-21",
-          "matchup": "LAL vs. GSW",
-          "pts": 23
         },
         {
-          "game_date": "2026-10-23",
-          "matchup": "LAL vs. LAC",
-          "pts": 28
-        },
-        {
-          "game_date": "2026-10-25",
-          "matchup": "LAL @ UTA",
-          "pts": 29
-        },
-        {
-          "game_date": "2026-10-27",
-          "matchup": "LAL vs. POR",
-          "pts": 26
-        },
-        {
-          "game_date": "2026-10-28",
-          "matchup": "LAL @ LAC",
-          "pts": 16
-        },
-        {
-          "game_date": "2026-10-30",
-          "matchup": "LAL @ GSW",
-          "pts": 21
-        },
-        {
-          "game_date": "2026-11-01",
-          "matchup": "LAL vs. TOR",
-          "pts": 19
-        },
-        {
-          "game_date": "2026-11-02",
-          "matchup": "LAL vs. MIA",
-          "pts": 27
-        },
-        {
-          "game_date": "2026-11-04",
-          "matchup": "LAL @ SAC",
-          "pts": 21
-        },
-        {
-          "game_date": "2026-11-06",
-          "matchup": "LAL vs. POR",
-          "pts": 25
-        },
-        {
-          "game_date": "2026-11-08",
-          "matchup": "LAL @ DET",
-          "pts": 43
-        },
-        {
-          "game_date": "2026-11-11",
-          "matchup": "LAL @ MIL",
-          "pts": 18
-        },
-        {
-          "game_date": "2026-11-27",
-          "matchup": "LAL @ SAS",
-          "pts": 21
-        },
-        {
-          "game_date": "2026-11-29",
-          "matchup": "LAL @ MEM",
-          "pts": 27
-        },
-        {
-          "game_date": "2026-11-30",
-          "matchup": "LAL @ HOU",
-          "pts": 18
-        },
-        {
-          "game_date": "2026-12-02",
-          "matchup": "LAL @ NOP",
-          "pts": 19
-        },
-        {
-          "game_date": "2026-12-06",
-          "matchup": "LAL @ OKC",
-          "pts": 26
-        },
-        {
-          "game_date": "2026-12-10",
-          "matchup": "LAL vs. UTA",
-          "pts": 34
-        },
-        {
-          "game_date": "2026-12-14",
-          "matchup": "LAL vs. NOP",
-          "pts": 31
-        },
-        {
-          "game_date": "2026-12-16",
-          "matchup": "LAL @ MIN",
-          "pts": 35
-        },
-        {
-          "game_date": "2026-12-18",
-          "matchup": "LAL @ MIN",
-          "pts": 35
-        },
-        {
-          "game_date": "2026-12-19",
-          "matchup": "LAL @ DEN",
-          "pts": 27
-        },
-        {
-          "game_date": "2026-12-21",
-          "matchup": "LAL vs. IND",
-          "pts": 16
+          "game_date": "2026-12-23",
+          "matchup": "DEN @ LAL",
+          "pts": 39
         }
       ]
     },
@@ -1377,6 +1297,136 @@
           "game_date": "2026-12-18",
           "matchup": "NYK @ WAS",
           "pts": 28
+        },
+        {
+          "game_date": "2026-12-23",
+          "matchup": "NYK vs. UTA",
+          "pts": 29
+        }
+      ]
+    },
+    {
+      "player_id": 1630559,
+      "games": [
+        {
+          "game_date": "2026-10-21",
+          "matchup": "LAL vs. GSW",
+          "pts": 23
+        },
+        {
+          "game_date": "2026-10-23",
+          "matchup": "LAL vs. LAC",
+          "pts": 28
+        },
+        {
+          "game_date": "2026-10-25",
+          "matchup": "LAL @ UTA",
+          "pts": 29
+        },
+        {
+          "game_date": "2026-10-27",
+          "matchup": "LAL vs. POR",
+          "pts": 26
+        },
+        {
+          "game_date": "2026-10-28",
+          "matchup": "LAL @ LAC",
+          "pts": 16
+        },
+        {
+          "game_date": "2026-10-30",
+          "matchup": "LAL @ GSW",
+          "pts": 21
+        },
+        {
+          "game_date": "2026-11-01",
+          "matchup": "LAL vs. TOR",
+          "pts": 19
+        },
+        {
+          "game_date": "2026-11-02",
+          "matchup": "LAL vs. MIA",
+          "pts": 27
+        },
+        {
+          "game_date": "2026-11-04",
+          "matchup": "LAL @ SAC",
+          "pts": 21
+        },
+        {
+          "game_date": "2026-11-06",
+          "matchup": "LAL vs. POR",
+          "pts": 25
+        },
+        {
+          "game_date": "2026-11-08",
+          "matchup": "LAL @ DET",
+          "pts": 43
+        },
+        {
+          "game_date": "2026-11-11",
+          "matchup": "LAL @ MIL",
+          "pts": 18
+        },
+        {
+          "game_date": "2026-11-27",
+          "matchup": "LAL @ SAS",
+          "pts": 21
+        },
+        {
+          "game_date": "2026-11-29",
+          "matchup": "LAL @ MEM",
+          "pts": 27
+        },
+        {
+          "game_date": "2026-11-30",
+          "matchup": "LAL @ HOU",
+          "pts": 18
+        },
+        {
+          "game_date": "2026-12-02",
+          "matchup": "LAL @ NOP",
+          "pts": 19
+        },
+        {
+          "game_date": "2026-12-06",
+          "matchup": "LAL @ OKC",
+          "pts": 26
+        },
+        {
+          "game_date": "2026-12-10",
+          "matchup": "LAL vs. UTA",
+          "pts": 34
+        },
+        {
+          "game_date": "2026-12-14",
+          "matchup": "LAL vs. NOP",
+          "pts": 31
+        },
+        {
+          "game_date": "2026-12-16",
+          "matchup": "LAL @ MIN",
+          "pts": 35
+        },
+        {
+          "game_date": "2026-12-18",
+          "matchup": "LAL @ MIN",
+          "pts": 35
+        },
+        {
+          "game_date": "2026-12-19",
+          "matchup": "LAL @ DEN",
+          "pts": 27
+        },
+        {
+          "game_date": "2026-12-21",
+          "matchup": "LAL vs. IND",
+          "pts": 16
+        },
+        {
+          "game_date": "2026-12-23",
+          "matchup": "LAL vs. DEN",
+          "pts": 18
         }
       ]
     }
