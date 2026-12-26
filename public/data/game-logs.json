@@ -277,6 +277,11 @@
           "game_date": "2026-12-23",
           "matchup": "SAS @ BKN",
           "pts": 25
+        },
+        {
+          "game_date": "2026-12-25",
+          "matchup": "SAS @ NYK",
+          "pts": 41
         }
       ]
     },
@@ -427,6 +432,11 @@
           "game_date": "2026-12-23",
           "matchup": "OKC @ NOP",
           "pts": 20
+        },
+        {
+          "game_date": "2026-12-25",
+          "matchup": "OKC @ MIN",
+          "pts": 38
         }
       ]
     },
@@ -567,6 +577,11 @@
           "game_date": "2026-12-23",
           "matchup": "BOS vs. POR",
           "pts": 26
+        },
+        {
+          "game_date": "2026-12-25",
+          "matchup": "BOS vs. MIA",
+          "pts": 30
         }
       ]
     },
@@ -712,6 +727,11 @@
           "game_date": "2026-12-23",
           "matchup": "MIA vs. CHI",
           "pts": 28
+        },
+        {
+          "game_date": "2026-12-25",
+          "matchup": "MIA @ BOS",
+          "pts": 21
         }
       ]
     },
@@ -1152,6 +1172,11 @@
           "game_date": "2026-12-23",
           "matchup": "DEN @ LAL",
           "pts": 39
+        },
+        {
+          "game_date": "2026-12-25",
+          "matchup": "DEN @ GSW",
+          "pts": 27
         }
       ]
     },
@@ -1302,6 +1327,11 @@
           "game_date": "2026-12-23",
           "matchup": "NYK vs. UTA",
           "pts": 29
+        },
+        {
+          "game_date": "2026-12-25",
+          "matchup": "NYK vs. SAS",
+          "pts": 32
         }
       ]
     },
@@ -1427,6 +1457,11 @@
           "game_date": "2026-12-23",
           "matchup": "LAL vs. DEN",
           "pts": 18
+        },
+        {
+          "game_date": "2026-12-25",
+          "matchup": "LAL vs. PHI",
+          "pts": 25
         }
       ]
     }

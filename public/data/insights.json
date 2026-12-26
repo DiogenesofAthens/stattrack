@@ -5,9 +5,9 @@
       "name": "Jayson Tatum",
       "team": "BOS",
       "alert": "hot",
-      "season_avg_pts": 27.7,
-      "last5_avg_pts": 33.6,
-      "delta_pct": 21.3
+      "season_avg_pts": 27.8,
+      "last5_avg_pts": 32.4,
+      "delta_pct": 16.5
     },
     {
       "player_id": 1642843,
@@ -41,27 +41,27 @@
       "name": "Victor Wembanyama",
       "team": "SAS",
       "alert": "watch",
-      "season_avg_pts": 31.6,
-      "last5_avg_pts": 29,
-      "delta_pct": -8.2
+      "season_avg_pts": 31.9,
+      "last5_avg_pts": 29.4,
+      "delta_pct": -7.8
     },
     {
       "player_id": 1628983,
       "name": "Shai Gilgeous-Alexander",
       "team": "OKC",
       "alert": "watch",
-      "season_avg_pts": 30.5,
-      "last5_avg_pts": 26.4,
-      "delta_pct": -13.4
+      "season_avg_pts": 30.7,
+      "last5_avg_pts": 28.6,
+      "delta_pct": -6.8
     },
     {
       "player_id": 203507,
       "name": "Giannis Antetokounmpo",
       "team": "MIA",
       "alert": "watch",
-      "season_avg_pts": 27.4,
-      "last5_avg_pts": 25.4,
-      "delta_pct": -7.3
+      "season_avg_pts": 27.2,
+      "last5_avg_pts": 27.2,
+      "delta_pct": 0
     },
     {
       "player_id": 1627750,
@@ -69,17 +69,17 @@
       "team": "DEN",
       "alert": "watch",
       "season_avg_pts": 26.1,
-      "last5_avg_pts": 27.2,
-      "delta_pct": 4.2
+      "last5_avg_pts": 28.6,
+      "delta_pct": 9.6
     },
     {
       "player_id": 1628973,
       "name": "Jalen Brunson",
       "team": "NYK",
       "alert": "watch",
-      "season_avg_pts": 25.5,
-      "last5_avg_pts": 24.6,
-      "delta_pct": -3.5
+      "season_avg_pts": 25.7,
+      "last5_avg_pts": 26.2,
+      "delta_pct": 1.9
     },
     {
       "player_id": 1630559,
@@ -87,8 +87,8 @@
       "team": "LAL",
       "alert": "watch",
       "season_avg_pts": 25.1,
-      "last5_avg_pts": 26.2,
-      "delta_pct": 4.4
+      "last5_avg_pts": 24.2,
+      "delta_pct": -3.6
     }
   ]
 }
