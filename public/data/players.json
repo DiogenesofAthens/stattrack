@@ -53,6 +53,19 @@
       "rank": 4
     },
     {
+      "player_id": 1642843,
+      "name": "Cooper Flagg",
+      "team": "DAL",
+      "gp": 29,
+      "pts": 27.6,
+      "reb": 6.9,
+      "ast": 8.2,
+      "fg_pct": 0.493,
+      "fg3_pct": 0.299,
+      "ft_pct": 0.877,
+      "rank": 5
+    },
+    {
       "player_id": 203507,
       "name": "Giannis Antetokounmpo",
       "team": "MIA",
@@ -63,32 +76,19 @@
       "fg_pct": 0.597,
       "fg3_pct": 0.3,
       "ft_pct": 0.62,
-      "rank": 5
-    },
-    {
-      "player_id": 1642843,
-      "name": "Cooper Flagg",
-      "team": "DAL",
-      "gp": 28,
-      "pts": 27.1,
-      "reb": 6.9,
-      "ast": 7.9,
-      "fg_pct": 0.489,
-      "fg3_pct": 0.308,
-      "ft_pct": 0.873,
       "rank": 6
     },
     {
       "player_id": 1626164,
       "name": "Devin Booker",
       "team": "PHX",
-      "gp": 30,
-      "pts": 26.5,
-      "reb": 3,
-      "ast": 5,
-      "fg_pct": 0.45,
-      "fg3_pct": 0.348,
-      "ft_pct": 0.887,
+      "gp": 31,
+      "pts": 26.6,
+      "reb": 3.1,
+      "ast": 4.9,
+      "fg_pct": 0.454,
+      "fg3_pct": 0.35,
+      "ft_pct": 0.879,
       "rank": 7
     },
     {
