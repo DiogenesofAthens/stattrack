@@ -60,17 +60,17 @@
       "team": "MIA",
       "alert": "watch",
       "season_avg_pts": 27.2,
-      "last5_avg_pts": 27.2,
-      "delta_pct": 0
+      "last5_avg_pts": 26.6,
+      "delta_pct": -2.2
     },
     {
       "player_id": 1627750,
       "name": "Jamal Murray",
       "team": "DEN",
       "alert": "watch",
-      "season_avg_pts": 26.1,
-      "last5_avg_pts": 28.6,
-      "delta_pct": 9.6
+      "season_avg_pts": 26.6,
+      "last5_avg_pts": 29.6,
+      "delta_pct": 11.3
     },
     {
       "player_id": 1628973,
@@ -78,17 +78,17 @@
       "team": "NYK",
       "alert": "watch",
       "season_avg_pts": 25.7,
-      "last5_avg_pts": 26.2,
-      "delta_pct": 1.9
+      "last5_avg_pts": 28.2,
+      "delta_pct": 9.7
     },
     {
       "player_id": 1630559,
       "name": "Austin Reaves",
       "team": "LAL",
       "alert": "watch",
-      "season_avg_pts": 25.1,
-      "last5_avg_pts": 24.2,
-      "delta_pct": -3.6
+      "season_avg_pts": 25.7,
+      "last5_avg_pts": 25.2,
+      "delta_pct": -1.9
     }
   ]
 }

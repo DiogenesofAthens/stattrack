@@ -882,6 +882,11 @@
           "game_date": "2026-12-25",
           "matchup": "MIA @ BOS",
           "pts": 21
+        },
+        {
+          "game_date": "2026-12-27",
+          "matchup": "MIA vs. CHA",
+          "pts": 27
         }
       ]
     },
@@ -1187,6 +1192,11 @@
           "game_date": "2026-12-25",
           "matchup": "DEN @ GSW",
           "pts": 27
+        },
+        {
+          "game_date": "2026-12-27",
+          "matchup": "DEN vs. IND",
+          "pts": 38
         }
       ]
     },
@@ -1342,6 +1352,11 @@
           "game_date": "2026-12-25",
           "matchup": "NYK vs. SAS",
           "pts": 32
+        },
+        {
+          "game_date": "2026-12-27",
+          "matchup": "NYK vs. BKN",
+          "pts": 27
         }
       ]
     },
@@ -1472,6 +1487,11 @@
           "game_date": "2026-12-25",
           "matchup": "LAL vs. PHI",
           "pts": 25
+        },
+        {
+          "game_date": "2026-12-27",
+          "matchup": "LAL vs. MEM",
+          "pts": 40
         }
       ]
     }
