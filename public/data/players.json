@@ -40,19 +40,6 @@
       "rank": 3
     },
     {
-      "player_id": 1628369,
-      "name": "Jayson Tatum",
-      "team": "BOS",
-      "gp": 28,
-      "pts": 27.8,
-      "reb": 7,
-      "ast": 6.9,
-      "fg_pct": 0.433,
-      "fg3_pct": 0.357,
-      "ft_pct": 0.829,
-      "rank": 4
-    },
-    {
       "player_id": 1642843,
       "name": "Cooper Flagg",
       "team": "DAL",
@@ -63,6 +50,19 @@
       "fg_pct": 0.493,
       "fg3_pct": 0.299,
       "ft_pct": 0.877,
+      "rank": 4
+    },
+    {
+      "player_id": 1628369,
+      "name": "Jayson Tatum",
+      "team": "BOS",
+      "gp": 29,
+      "pts": 27.6,
+      "reb": 6.9,
+      "ast": 6.9,
+      "fg_pct": 0.431,
+      "fg3_pct": 0.354,
+      "ft_pct": 0.828,
       "rank": 5
     },
     {
@@ -82,26 +82,26 @@
       "player_id": 1626164,
       "name": "Devin Booker",
       "team": "PHX",
-      "gp": 31,
-      "pts": 26.6,
-      "reb": 3.1,
+      "gp": 32,
+      "pts": 26.8,
+      "reb": 3,
       "ast": 4.9,
-      "fg_pct": 0.454,
-      "fg3_pct": 0.35,
-      "ft_pct": 0.879,
+      "fg_pct": 0.459,
+      "fg3_pct": 0.357,
+      "ft_pct": 0.876,
       "rank": 7
     },
     {
       "player_id": 1627750,
       "name": "Jamal Murray",
       "team": "DEN",
-      "gp": 29,
-      "pts": 26.6,
+      "gp": 30,
+      "pts": 26.3,
       "reb": 4.4,
-      "ast": 5.5,
-      "fg_pct": 0.503,
-      "fg3_pct": 0.438,
-      "ft_pct": 0.897,
+      "ast": 5.6,
+      "fg_pct": 0.496,
+      "fg3_pct": 0.433,
+      "ft_pct": 0.899,
       "rank": 8
     },
     {

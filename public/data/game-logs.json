@@ -441,151 +441,6 @@
       ]
     },
     {
-      "player_id": 1628369,
-      "games": [
-        {
-          "game_date": "2026-10-20",
-          "matchup": "BOS @ DET",
-          "pts": 13
-        },
-        {
-          "game_date": "2026-10-23",
-          "matchup": "BOS vs. NYK",
-          "pts": 36
-        },
-        {
-          "game_date": "2026-10-26",
-          "matchup": "BOS vs. CHI",
-          "pts": 23
-        },
-        {
-          "game_date": "2026-10-27",
-          "matchup": "BOS vs. BKN",
-          "pts": 40
-        },
-        {
-          "game_date": "2026-10-30",
-          "matchup": "BOS vs. CHI",
-          "pts": 26
-        },
-        {
-          "game_date": "2026-11-01",
-          "matchup": "BOS @ ORL",
-          "pts": 32
-        },
-        {
-          "game_date": "2026-11-02",
-          "matchup": "BOS @ HOU",
-          "pts": 19
-        },
-        {
-          "game_date": "2026-11-06",
-          "matchup": "BOS @ CHA",
-          "pts": 34
-        },
-        {
-          "game_date": "2026-11-08",
-          "matchup": "BOS @ MIL",
-          "pts": 21
-        },
-        {
-          "game_date": "2026-11-10",
-          "matchup": "BOS @ PHI",
-          "pts": 21
-        },
-        {
-          "game_date": "2026-11-11",
-          "matchup": "BOS @ TOR",
-          "pts": 24
-        },
-        {
-          "game_date": "2026-11-15",
-          "matchup": "BOS vs. DAL",
-          "pts": 32
-        },
-        {
-          "game_date": "2026-11-16",
-          "matchup": "BOS vs. ORL",
-          "pts": 24
-        },
-        {
-          "game_date": "2026-11-18",
-          "matchup": "BOS @ DEN",
-          "pts": 24
-        },
-        {
-          "game_date": "2026-11-22",
-          "matchup": "BOS @ GSW",
-          "pts": 27
-        },
-        {
-          "game_date": "2026-11-24",
-          "matchup": "BOS @ WAS",
-          "pts": 41
-        },
-        {
-          "game_date": "2026-11-27",
-          "matchup": "BOS vs. ATL",
-          "pts": 20
-        },
-        {
-          "game_date": "2026-11-29",
-          "matchup": "BOS @ SAS",
-          "pts": 23
-        },
-        {
-          "game_date": "2026-11-30",
-          "matchup": "BOS @ DAL",
-          "pts": 22
-        },
-        {
-          "game_date": "2026-12-02",
-          "matchup": "BOS vs. CHA",
-          "pts": 17
-        },
-        {
-          "game_date": "2026-12-05",
-          "matchup": "BOS @ DET",
-          "pts": 27
-        },
-        {
-          "game_date": "2026-12-08",
-          "matchup": "BOS @ ATL",
-          "pts": 33
-        },
-        {
-          "game_date": "2026-12-13",
-          "matchup": "BOS @ BKN",
-          "pts": 36
-        },
-        {
-          "game_date": "2026-12-16",
-          "matchup": "BOS vs. WAS",
-          "pts": 36
-        },
-        {
-          "game_date": "2026-12-18",
-          "matchup": "BOS vs. UTA",
-          "pts": 35
-        },
-        {
-          "game_date": "2026-12-20",
-          "matchup": "BOS vs. DET",
-          "pts": 35
-        },
-        {
-          "game_date": "2026-12-23",
-          "matchup": "BOS vs. POR",
-          "pts": 26
-        },
-        {
-          "game_date": "2026-12-25",
-          "matchup": "BOS vs. MIA",
-          "pts": 30
-        }
-      ]
-    },
-    {
       "player_id": 1642843,
       "games": [
         {
@@ -732,6 +587,156 @@
           "game_date": "2026-12-26",
           "matchup": "DAL vs. PHX",
           "pts": 41
+        }
+      ]
+    },
+    {
+      "player_id": 1628369,
+      "games": [
+        {
+          "game_date": "2026-10-20",
+          "matchup": "BOS @ DET",
+          "pts": 13
+        },
+        {
+          "game_date": "2026-10-23",
+          "matchup": "BOS vs. NYK",
+          "pts": 36
+        },
+        {
+          "game_date": "2026-10-26",
+          "matchup": "BOS vs. CHI",
+          "pts": 23
+        },
+        {
+          "game_date": "2026-10-27",
+          "matchup": "BOS vs. BKN",
+          "pts": 40
+        },
+        {
+          "game_date": "2026-10-30",
+          "matchup": "BOS vs. CHI",
+          "pts": 26
+        },
+        {
+          "game_date": "2026-11-01",
+          "matchup": "BOS @ ORL",
+          "pts": 32
+        },
+        {
+          "game_date": "2026-11-02",
+          "matchup": "BOS @ HOU",
+          "pts": 19
+        },
+        {
+          "game_date": "2026-11-06",
+          "matchup": "BOS @ CHA",
+          "pts": 34
+        },
+        {
+          "game_date": "2026-11-08",
+          "matchup": "BOS @ MIL",
+          "pts": 21
+        },
+        {
+          "game_date": "2026-11-10",
+          "matchup": "BOS @ PHI",
+          "pts": 21
+        },
+        {
+          "game_date": "2026-11-11",
+          "matchup": "BOS @ TOR",
+          "pts": 24
+        },
+        {
+          "game_date": "2026-11-15",
+          "matchup": "BOS vs. DAL",
+          "pts": 32
+        },
+        {
+          "game_date": "2026-11-16",
+          "matchup": "BOS vs. ORL",
+          "pts": 24
+        },
+        {
+          "game_date": "2026-11-18",
+          "matchup": "BOS @ DEN",
+          "pts": 24
+        },
+        {
+          "game_date": "2026-11-22",
+          "matchup": "BOS @ GSW",
+          "pts": 27
+        },
+        {
+          "game_date": "2026-11-24",
+          "matchup": "BOS @ WAS",
+          "pts": 41
+        },
+        {
+          "game_date": "2026-11-27",
+          "matchup": "BOS vs. ATL",
+          "pts": 20
+        },
+        {
+          "game_date": "2026-11-29",
+          "matchup": "BOS @ SAS",
+          "pts": 23
+        },
+        {
+          "game_date": "2026-11-30",
+          "matchup": "BOS @ DAL",
+          "pts": 22
+        },
+        {
+          "game_date": "2026-12-02",
+          "matchup": "BOS vs. CHA",
+          "pts": 17
+        },
+        {
+          "game_date": "2026-12-05",
+          "matchup": "BOS @ DET",
+          "pts": 27
+        },
+        {
+          "game_date": "2026-12-08",
+          "matchup": "BOS @ ATL",
+          "pts": 33
+        },
+        {
+          "game_date": "2026-12-13",
+          "matchup": "BOS @ BKN",
+          "pts": 36
+        },
+        {
+          "game_date": "2026-12-16",
+          "matchup": "BOS vs. WAS",
+          "pts": 36
+        },
+        {
+          "game_date": "2026-12-18",
+          "matchup": "BOS vs. UTA",
+          "pts": 35
+        },
+        {
+          "game_date": "2026-12-20",
+          "matchup": "BOS vs. DET",
+          "pts": 35
+        },
+        {
+          "game_date": "2026-12-23",
+          "matchup": "BOS vs. POR",
+          "pts": 26
+        },
+        {
+          "game_date": "2026-12-25",
+          "matchup": "BOS vs. MIA",
+          "pts": 30
+        },
+        {
+          "game_date": "2026-12-28",
+          "matchup": "BOS vs. CLE",
+          "pts": 22
         }
       ]
     },
@@ -1047,6 +1052,11 @@
           "game_date": "2026-12-26",
           "matchup": "PHX @ DAL",
           "pts": 31
+        },
+        {
+          "game_date": "2026-12-28",
+          "matchup": "PHX vs. GSW",
+          "pts": 32
         }
       ]
     },
@@ -1197,6 +1207,11 @@
           "game_date": "2026-12-27",
           "matchup": "DEN vs. IND",
           "pts": 38
+        },
+        {
+          "game_date": "2026-12-28",
+          "matchup": "DEN vs. MIN",
+          "pts": 19
         }
       ]
     },

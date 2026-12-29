@@ -19,15 +19,15 @@
       "pts": 30.7
     },
     {
-      "player_id": 1628369,
-      "name": "Jayson Tatum",
-      "team": "BOS",
-      "pts": 27.8
-    },
-    {
       "player_id": 1642843,
       "name": "Cooper Flagg",
       "team": "DAL",
+      "pts": 27.6
+    },
+    {
+      "player_id": 1628369,
+      "name": "Jayson Tatum",
+      "team": "BOS",
       "pts": 27.6
     },
     {
@@ -40,13 +40,13 @@
       "player_id": 1626164,
       "name": "Devin Booker",
       "team": "PHX",
-      "pts": 26.6
+      "pts": 26.8
     },
     {
       "player_id": 1627750,
       "name": "Jamal Murray",
       "team": "DEN",
-      "pts": 26.6
+      "pts": 26.3
     },
     {
       "player_id": 1628973,
