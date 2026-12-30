@@ -5,9 +5,9 @@
       "name": "Cooper Flagg",
       "team": "DAL",
       "alert": "hot",
-      "season_avg_pts": 27.6,
-      "last5_avg_pts": 35.2,
-      "delta_pct": 27.5
+      "season_avg_pts": 28,
+      "last5_avg_pts": 39.2,
+      "delta_pct": 40
     },
     {
       "player_id": 1626164,
@@ -19,31 +19,40 @@
       "delta_pct": 22.4
     },
     {
+      "player_id": 203507,
+      "name": "Giannis Antetokounmpo",
+      "team": "MIA",
+      "alert": "cold",
+      "season_avg_pts": 26.7,
+      "last5_avg_pts": 22.4,
+      "delta_pct": -16.1
+    },
+    {
       "player_id": 1629029,
       "name": "Luka Dončić",
       "team": "LAL",
       "alert": "watch",
-      "season_avg_pts": 36,
-      "last5_avg_pts": 34.8,
-      "delta_pct": -3.3
+      "season_avg_pts": 36.2,
+      "last5_avg_pts": 37.4,
+      "delta_pct": 3.3
     },
     {
       "player_id": 1641705,
       "name": "Victor Wembanyama",
       "team": "SAS",
       "alert": "watch",
-      "season_avg_pts": 31.9,
-      "last5_avg_pts": 29.4,
-      "delta_pct": -7.8
+      "season_avg_pts": 31.7,
+      "last5_avg_pts": 29.2,
+      "delta_pct": -7.9
     },
     {
       "player_id": 1628983,
       "name": "Shai Gilgeous-Alexander",
       "team": "OKC",
       "alert": "watch",
-      "season_avg_pts": 30.7,
-      "last5_avg_pts": 28.6,
-      "delta_pct": -6.8
+      "season_avg_pts": 31,
+      "last5_avg_pts": 32.6,
+      "delta_pct": 5.2
     },
     {
       "player_id": 1628369,
@@ -53,15 +62,6 @@
       "season_avg_pts": 27.6,
       "last5_avg_pts": 29.6,
       "delta_pct": 7.2
-    },
-    {
-      "player_id": 203507,
-      "name": "Giannis Antetokounmpo",
-      "team": "MIA",
-      "alert": "watch",
-      "season_avg_pts": 27.2,
-      "last5_avg_pts": 26.6,
-      "delta_pct": -2.2
     },
     {
       "player_id": 1627750,
@@ -86,9 +86,9 @@
       "name": "Austin Reaves",
       "team": "LAL",
       "alert": "watch",
-      "season_avg_pts": 25.7,
-      "last5_avg_pts": 25.2,
-      "delta_pct": -1.9
+      "season_avg_pts": 25.4,
+      "last5_avg_pts": 23.6,
+      "delta_pct": -7.1
     }
   ]
 }

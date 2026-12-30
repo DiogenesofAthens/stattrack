@@ -127,6 +127,11 @@
           "game_date": "2026-12-23",
           "matchup": "LAL vs. DEN",
           "pts": 24
+        },
+        {
+          "game_date": "2026-12-29",
+          "matchup": "LAL vs. HOU",
+          "pts": 40
         }
       ]
     },
@@ -282,6 +287,11 @@
           "game_date": "2026-12-25",
           "matchup": "SAS @ NYK",
           "pts": 41
+        },
+        {
+          "game_date": "2026-12-29",
+          "matchup": "SAS @ MEM",
+          "pts": 25
         }
       ]
     },
@@ -437,6 +447,11 @@
           "game_date": "2026-12-25",
           "matchup": "OKC @ MIN",
           "pts": 38
+        },
+        {
+          "game_date": "2026-12-29",
+          "matchup": "OKC vs. MIL",
+          "pts": 40
         }
       ]
     },
@@ -587,6 +602,11 @@
           "game_date": "2026-12-26",
           "matchup": "DAL vs. PHX",
           "pts": 41
+        },
+        {
+          "game_date": "2026-12-29",
+          "matchup": "DAL vs. MIA",
+          "pts": 39
         }
       ]
     },
@@ -737,161 +757,6 @@
           "game_date": "2026-12-28",
           "matchup": "BOS vs. CLE",
           "pts": 22
-        }
-      ]
-    },
-    {
-      "player_id": 203507,
-      "games": [
-        {
-          "game_date": "2026-10-21",
-          "matchup": "MIA vs. MIN",
-          "pts": 35
-        },
-        {
-          "game_date": "2026-10-23",
-          "matchup": "MIA vs. DET",
-          "pts": 36
-        },
-        {
-          "game_date": "2026-10-24",
-          "matchup": "MIA @ CHA",
-          "pts": 14
-        },
-        {
-          "game_date": "2026-10-26",
-          "matchup": "MIA vs. DAL",
-          "pts": 29
-        },
-        {
-          "game_date": "2026-10-28",
-          "matchup": "MIA @ ATL",
-          "pts": 24
-        },
-        {
-          "game_date": "2026-10-30",
-          "matchup": "MIA vs. IND",
-          "pts": 31
-        },
-        {
-          "game_date": "2026-11-02",
-          "matchup": "MIA @ LAL",
-          "pts": 30
-        },
-        {
-          "game_date": "2026-11-04",
-          "matchup": "MIA @ LAC",
-          "pts": 27
-        },
-        {
-          "game_date": "2026-11-05",
-          "matchup": "MIA @ GSW",
-          "pts": 20
-        },
-        {
-          "game_date": "2026-11-08",
-          "matchup": "MIA @ SAC",
-          "pts": 29
-        },
-        {
-          "game_date": "2026-11-10",
-          "matchup": "MIA @ UTA",
-          "pts": 30
-        },
-        {
-          "game_date": "2026-11-13",
-          "matchup": "MIA vs. CLE",
-          "pts": 37
-        },
-        {
-          "game_date": "2026-11-14",
-          "matchup": "MIA vs. DET",
-          "pts": 34
-        },
-        {
-          "game_date": "2026-11-16",
-          "matchup": "MIA vs. HOU",
-          "pts": 20
-        },
-        {
-          "game_date": "2026-11-18",
-          "matchup": "MIA vs. MIL",
-          "pts": 27
-        },
-        {
-          "game_date": "2026-11-25",
-          "matchup": "MIA @ PHI",
-          "pts": 32
-        },
-        {
-          "game_date": "2026-11-27",
-          "matchup": "MIA @ NYK",
-          "pts": 22
-        },
-        {
-          "game_date": "2026-11-29",
-          "matchup": "MIA @ CLE",
-          "pts": 36
-        },
-        {
-          "game_date": "2026-12-01",
-          "matchup": "MIA vs. ATL",
-          "pts": 27
-        },
-        {
-          "game_date": "2026-12-03",
-          "matchup": "MIA vs. WAS",
-          "pts": 29
-        },
-        {
-          "game_date": "2026-12-10",
-          "matchup": "MIA vs. CLE",
-          "pts": 21
-        },
-        {
-          "game_date": "2026-12-12",
-          "matchup": "MIA vs. NYK",
-          "pts": 23
-        },
-        {
-          "game_date": "2026-12-14",
-          "matchup": "MIA @ CHI",
-          "pts": 28
-        },
-        {
-          "game_date": "2026-12-16",
-          "matchup": "MIA @ MEM",
-          "pts": 12
-        },
-        {
-          "game_date": "2026-12-18",
-          "matchup": "MIA vs. LAC",
-          "pts": 30
-        },
-        {
-          "game_date": "2026-12-20",
-          "matchup": "MIA vs. SAC",
-          "pts": 33
-        },
-        {
-          "game_date": "2026-12-21",
-          "matchup": "MIA vs. CHI",
-          "pts": 24
-        },
-        {
-          "game_date": "2026-12-23",
-          "matchup": "MIA vs. CHI",
-          "pts": 28
-        },
-        {
-          "game_date": "2026-12-25",
-          "matchup": "MIA @ BOS",
-          "pts": 21
-        },
-        {
-          "game_date": "2026-12-27",
-          "matchup": "MIA vs. CHA",
-          "pts": 27
         }
       ]
     },
@@ -1057,6 +922,166 @@
           "game_date": "2026-12-28",
           "matchup": "PHX vs. GSW",
           "pts": 32
+        }
+      ]
+    },
+    {
+      "player_id": 203507,
+      "games": [
+        {
+          "game_date": "2026-10-21",
+          "matchup": "MIA vs. MIN",
+          "pts": 35
+        },
+        {
+          "game_date": "2026-10-23",
+          "matchup": "MIA vs. DET",
+          "pts": 36
+        },
+        {
+          "game_date": "2026-10-24",
+          "matchup": "MIA @ CHA",
+          "pts": 14
+        },
+        {
+          "game_date": "2026-10-26",
+          "matchup": "MIA vs. DAL",
+          "pts": 29
+        },
+        {
+          "game_date": "2026-10-28",
+          "matchup": "MIA @ ATL",
+          "pts": 24
+        },
+        {
+          "game_date": "2026-10-30",
+          "matchup": "MIA vs. IND",
+          "pts": 31
+        },
+        {
+          "game_date": "2026-11-02",
+          "matchup": "MIA @ LAL",
+          "pts": 30
+        },
+        {
+          "game_date": "2026-11-04",
+          "matchup": "MIA @ LAC",
+          "pts": 27
+        },
+        {
+          "game_date": "2026-11-05",
+          "matchup": "MIA @ GSW",
+          "pts": 20
+        },
+        {
+          "game_date": "2026-11-08",
+          "matchup": "MIA @ SAC",
+          "pts": 29
+        },
+        {
+          "game_date": "2026-11-10",
+          "matchup": "MIA @ UTA",
+          "pts": 30
+        },
+        {
+          "game_date": "2026-11-13",
+          "matchup": "MIA vs. CLE",
+          "pts": 37
+        },
+        {
+          "game_date": "2026-11-14",
+          "matchup": "MIA vs. DET",
+          "pts": 34
+        },
+        {
+          "game_date": "2026-11-16",
+          "matchup": "MIA vs. HOU",
+          "pts": 20
+        },
+        {
+          "game_date": "2026-11-18",
+          "matchup": "MIA vs. MIL",
+          "pts": 27
+        },
+        {
+          "game_date": "2026-11-25",
+          "matchup": "MIA @ PHI",
+          "pts": 32
+        },
+        {
+          "game_date": "2026-11-27",
+          "matchup": "MIA @ NYK",
+          "pts": 22
+        },
+        {
+          "game_date": "2026-11-29",
+          "matchup": "MIA @ CLE",
+          "pts": 36
+        },
+        {
+          "game_date": "2026-12-01",
+          "matchup": "MIA vs. ATL",
+          "pts": 27
+        },
+        {
+          "game_date": "2026-12-03",
+          "matchup": "MIA vs. WAS",
+          "pts": 29
+        },
+        {
+          "game_date": "2026-12-10",
+          "matchup": "MIA vs. CLE",
+          "pts": 21
+        },
+        {
+          "game_date": "2026-12-12",
+          "matchup": "MIA vs. NYK",
+          "pts": 23
+        },
+        {
+          "game_date": "2026-12-14",
+          "matchup": "MIA @ CHI",
+          "pts": 28
+        },
+        {
+          "game_date": "2026-12-16",
+          "matchup": "MIA @ MEM",
+          "pts": 12
+        },
+        {
+          "game_date": "2026-12-18",
+          "matchup": "MIA vs. LAC",
+          "pts": 30
+        },
+        {
+          "game_date": "2026-12-20",
+          "matchup": "MIA vs. SAC",
+          "pts": 33
+        },
+        {
+          "game_date": "2026-12-21",
+          "matchup": "MIA vs. CHI",
+          "pts": 24
+        },
+        {
+          "game_date": "2026-12-23",
+          "matchup": "MIA vs. CHI",
+          "pts": 28
+        },
+        {
+          "game_date": "2026-12-25",
+          "matchup": "MIA @ BOS",
+          "pts": 21
+        },
+        {
+          "game_date": "2026-12-27",
+          "matchup": "MIA vs. CHA",
+          "pts": 27
+        },
+        {
+          "game_date": "2026-12-29",
+          "matchup": "MIA @ DAL",
+          "pts": 12
         }
       ]
     },
@@ -1507,6 +1532,11 @@
           "game_date": "2026-12-27",
           "matchup": "LAL vs. MEM",
           "pts": 40
+        },
+        {
+          "game_date": "2026-12-29",
+          "matchup": "LAL vs. HOU",
+          "pts": 19
         }
       ]
     }
