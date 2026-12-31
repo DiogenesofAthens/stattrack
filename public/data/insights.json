@@ -14,9 +14,9 @@
       "name": "Devin Booker",
       "team": "PHX",
       "alert": "hot",
-      "season_avg_pts": 26.8,
-      "last5_avg_pts": 32.8,
-      "delta_pct": 22.4
+      "season_avg_pts": 27.1,
+      "last5_avg_pts": 33,
+      "delta_pct": 21.8
     },
     {
       "player_id": 203507,
@@ -59,9 +59,9 @@
       "name": "Jayson Tatum",
       "team": "BOS",
       "alert": "watch",
-      "season_avg_pts": 27.6,
-      "last5_avg_pts": 29.6,
-      "delta_pct": 7.2
+      "season_avg_pts": 27.4,
+      "last5_avg_pts": 27.4,
+      "delta_pct": 0
     },
     {
       "player_id": 1627750,
@@ -78,8 +78,8 @@
       "team": "NYK",
       "alert": "watch",
       "season_avg_pts": 25.7,
-      "last5_avg_pts": 28.2,
-      "delta_pct": 9.7
+      "last5_avg_pts": 27.8,
+      "delta_pct": 8.2
     },
     {
       "player_id": 1630559,

@@ -757,6 +757,11 @@
           "game_date": "2026-12-28",
           "matchup": "BOS vs. CLE",
           "pts": 22
+        },
+        {
+          "game_date": "2026-12-30",
+          "matchup": "BOS @ CHI",
+          "pts": 24
         }
       ]
     },
@@ -922,6 +927,11 @@
           "game_date": "2026-12-28",
           "matchup": "PHX vs. GSW",
           "pts": 32
+        },
+        {
+          "game_date": "2026-12-30",
+          "matchup": "PHX vs. PHI",
+          "pts": 36
         }
       ]
     },
@@ -1397,6 +1407,11 @@
           "game_date": "2026-12-27",
           "matchup": "NYK vs. BKN",
           "pts": 27
+        },
+        {
+          "game_date": "2026-12-30",
+          "matchup": "NYK @ UTA",
+          "pts": 23
         }
       ]
     },
