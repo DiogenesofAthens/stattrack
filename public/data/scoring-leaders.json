@@ -4,7 +4,7 @@
       "player_id": 1629029,
       "name": "Luka Dončić",
       "team": "LAL",
-      "pts": 36.2
+      "pts": 36.1
     },
     {
       "player_id": 1641705,
@@ -16,7 +16,7 @@
       "player_id": 1628983,
       "name": "Shai Gilgeous-Alexander",
       "team": "OKC",
-      "pts": 31
+      "pts": 31.3
     },
     {
       "player_id": 1642843,
@@ -34,7 +34,7 @@
       "player_id": 1626164,
       "name": "Devin Booker",
       "team": "PHX",
-      "pts": 27.1
+      "pts": 27.4
     },
     {
       "player_id": 203507,
@@ -46,19 +46,19 @@
       "player_id": 1627750,
       "name": "Jamal Murray",
       "team": "DEN",
-      "pts": 26.3
+      "pts": 26.5
     },
     {
-      "player_id": 1628973,
-      "name": "Jalen Brunson",
-      "team": "NYK",
+      "player_id": 1628378,
+      "name": "Donovan Mitchell",
+      "team": "CLE",
       "pts": 25.7
     },
     {
       "player_id": 1630559,
       "name": "Austin Reaves",
       "team": "LAL",
-      "pts": 25.4
+      "pts": 25.7
     }
   ]
 }
